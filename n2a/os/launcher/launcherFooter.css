@@ -1,0 +1,11 @@
+/* Optional product footer; the standalone simulator retains app search. */
+.launcher-bottom-with-assistant{position:absolute;left:0;right:0;z-index:70;padding:0 14px 27px;}
+.launcher-bottom-with-assistant>.w-full{padding:4px 10px 13px;}
+.launcher-bottom-with-assistant .launcher-page-position{padding:0;}
+.launcher-bottom-with-assistant.is-keyboard{padding-bottom:8px;}
+.launcher-bottom-with-assistant.is-keyboard>.w-full{display:none;}
+
+.launcher-bottom-with-assistant{box-sizing:border-box;width:100%;max-width:100%;}
+.launcher-page-dot{display:flex;align-items:center;justify-content:center;width:26px;height:24px;padding:0;border:0;background:transparent;cursor:pointer;}
+.launcher-page-dot>span{display:block;}
+.launcher-page-dot:focus-visible{outline:2px solid #6fbcff;border-radius:12px;}

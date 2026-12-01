@@ -1,0 +1,28 @@
+[
+  {
+    "id": "original",
+    "revision": "1",
+    "protocol": 1,
+    "label": "原版 · MobileGym"
+  },
+  {
+    "id": "celia-v1",
+    "revision": "2026.11.06.1",
+    "protocol": 1,
+    "label": "Celia v1 · 保留版",
+    "selectable": false
+  },
+  {
+    "id": "celia-v2",
+    "revision": "2026.11.06.2",
+    "protocol": 1,
+    "label": "Celia v2 · 连续体验",
+    "selectable": false
+  },
+  {
+    "id": "xiaoyi-v3",
+    "revision": "2026.11.19.2",
+    "protocol": 1,
+    "label": "小艺 · Luma V9"
+  }
+]

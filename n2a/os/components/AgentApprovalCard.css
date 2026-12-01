@@ -1,0 +1,25 @@
+.agent-approval-card { background: #f6faf7f5; color: #22392d; border: 1px solid #ffffffa6; border-radius: 14px; padding: 10px 12px; box-shadow: 0 3px 12px #0000000a; text-align: left; overflow-wrap: anywhere; }
+.lock-screen-notifications > .agent-approval-card, .lock-screen-notifications .notification-group { margin-bottom: 9px; }
+.notification-group.has-approval > .lock-screen-notification { margin-bottom: 0; border-radius: 16px 16px 0 0; box-shadow: none; }
+.notification-group.has-approval > .shade-notification { border-radius: 16px 16px 0 0; box-shadow: none; }
+.notification-group > .agent-approval-card.attached { border-radius: 0 0 16px 16px; border-top: 1px solid #cbdccf; box-shadow: none; }
+.agent-approval-card header { display: flex; align-items: center; gap: 6px; }
+.agent-approval-icon { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; background: #dfebe2; border-radius: 7px; color: #326348; flex-shrink: 0; }
+.agent-approval-card header div { flex: 1; min-width: 0; display: flex; align-items: center; flex-wrap: wrap; column-gap: 6px; }
+.agent-approval-card header strong { font-size: 11px; font-weight: 650; line-height: 1.5; }
+.agent-approval-card header small { font-size: 9px; color: #708375; line-height: 1.5; }
+.agent-approval-status { font-size: 9px; color: #64796b; flex-shrink: 0; }
+.agent-approval-status.pending { color: #977329; }
+.agent-approval-status.sent { color: #27714b; }
+.agent-approval-source { margin-bottom: 8px; padding: 0 0 7px 8px; border-left: 2px solid #acc6b3; border-bottom: 1px solid #dce6de; }
+.agent-approval-source span { font-size: 9px; color: #738579; }
+.agent-approval-source p, .agent-approval-draft p { font-size: 12px; line-height: 1.5; white-space: pre-wrap; margin: 3px 0 0; max-height: 72px; overflow-y: auto; }
+.agent-approval-draft { display: block; margin: 7px 0; }
+.agent-approval-draft textarea { display: block; width: 100%; box-sizing: border-box; resize: vertical; border: 1px solid #d3dfd5; border-radius: 8px; background: #fff; color: #263e30; font: inherit; font-size: 12px; line-height: 1.5; padding: 6px 8px; margin: 0; min-height: 48px; max-height: 144px; user-select: text; }
+.agent-approval-draft textarea:focus { outline: 2px solid #81af92; outline-offset: 1px; }
+.agent-approval-actions { display: flex; gap: 6px; }
+.agent-approval-card .agent-approval-actions button { display: flex; align-items: center; justify-content: center; gap: 4px; flex: 1; min-height: 34px; padding: 4px 8px; border: 1px solid #d2ded4; border-radius: 8px; background: #edf2ed; color: #566b5c; font: inherit; font-size: 11px; line-height: 1.5; cursor: pointer; }
+.agent-approval-card .agent-approval-actions .agent-approval-accept { flex: 1.6; background: #326749; color: #fff; border-color: #326749; }
+.agent-approval-actions button:disabled { opacity: .4; cursor: default; }
+.agent-approval-hint { font-size: 9px; color: #7b8b80; line-height: 1.4; margin: 6px 0 0; text-align: center; }
+.agent-approval-error { font-size: 11px; color: #a5483f; margin: 6px 0 0; }

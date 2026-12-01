@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "emitDeclarationOnly": true,
+    "rootDir": ".",
+    "outDir": "dist-phone-sdk/types"
+  },
+  "include": ["phone/public.ts", "phone/time.ts", "os/types/globals.d.ts"]
+}

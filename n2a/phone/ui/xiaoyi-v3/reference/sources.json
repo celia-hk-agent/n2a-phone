@@ -1,0 +1,34 @@
+[
+  {
+    "file": "phone-v4.css",
+    "sha256": "24590c393e30fd81e377a7a94ce6c1ff27ce35b16b3e8471c70cd23acb4635d4"
+  },
+  {
+    "file": "domain-chat-v4.css",
+    "sha256": "3257452e44a66013c66aedc3f96bdc2e95e895777e71aaceb49948d5464f9558"
+  },
+  {
+    "file": "liquid-glass-v4.css",
+    "sha256": "99c56e2b0a188623e8bfda43f558a305f9ea92ce2e27b9040e4015754b34757f"
+  },
+  {
+    "file": "clear-glass-v4.css",
+    "sha256": "4e96ccf4f936a98593fcf99cbb4bae9cb22555a777bf4bbcedb7727de772e813"
+  },
+  {
+    "file": "elegant-v4.css",
+    "sha256": "770f1d4a2703a2c18a9bf7cc7cb2ecfdf967617ed101fd587b4cc29fd4bed92c"
+  },
+  {
+    "file": "transparent-v4.css",
+    "sha256": "32cfa427ca58ee11a893997e074288e6421eec8988e781fcbe29b742694cc71c"
+  },
+  {
+    "file": "hub-native-v4.css",
+    "sha256": "62be7b5a1c81f9c908cbd7c2b799f13faebcdeb6886982288129d4ad987c9cd4"
+  },
+  {
+    "file": "personal-news-v4.css",
+    "sha256": "59d324bf207034308b9b2222e1352514fabd1bf7e0d071d9bd1e656c2b20a794"
+  }
+]

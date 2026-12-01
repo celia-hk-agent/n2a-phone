@@ -1,0 +1,9 @@
+.notification-message-card { background: #f7faffed; color: #1d283a; border: 1px solid #fff8; border-radius: 16px; padding: 13px 14px; text-align: left; box-shadow: 0 3px 12px #0000000a; }
+.lock-screen-notifications > .notification-message-card { margin-bottom: 9px; }
+.notification-message-card header { display: flex; align-items: center; gap: 7px; }
+.notification-message-card header img { width: 25px; height: 25px; object-fit: contain; flex-shrink: 0; }
+.notification-message-card header strong { flex: 1; min-width: 0; font-size: 12px; font-weight: 650; }
+.notification-message-card time { color: #778296; font-size: 10px; flex-shrink: 0; }
+.notification-message-unread { width: 5px; height: 5px; border-radius: 50%; background: #4784ef; flex-shrink: 0; }
+.notification-message-card header button { display: flex; padding: 4px; border: 0; background: none; color: #778296; cursor: pointer; }
+.notification-message-card p { margin: 10px 0 0; font-size: 13px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }

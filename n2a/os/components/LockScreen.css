@@ -1,0 +1,32 @@
+.lock-screen {
+  position: absolute; inset: 0; z-index: 6000; display: flex; flex-direction: column;
+  color: #fff; background-color: #102443; background-position: center; background-size: cover;
+  overflow: hidden; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.lock-screen button { cursor: pointer; font: inherit; color: inherit; }
+.lock-screen button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.lock-screen-status { display: flex; align-items: center; justify-content: space-between; padding: 16px 26px 0; font-size: 11px; flex-shrink: 0; }
+.lock-screen-status > span:last-child { display: flex; align-items: center; gap: 5px; }
+.lock-screen-content { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0 17px; transition: opacity 120ms; }
+.lock-screen-clock { display: flex; flex-direction: column; align-items: center; padding-top: 36px; padding-bottom: 36px; flex-shrink: 0; text-shadow: 0 2px 22px #0003; }
+.lock-screen-time { font-size: 82px; font-weight: 250; letter-spacing: -4px; line-height: 1.3; font-variant-numeric: tabular-nums; margin-top: 12px; }
+.lock-screen-date { font-size: 16px; letter-spacing: .6px; margin-top: 3px; }
+.lock-screen-notifications { overflow-y: auto; min-height: 0; padding: 2px 1px 12px; scrollbar-width: none; overscroll-behavior: contain; }
+.lock-screen-notification-heading { display: flex; justify-content: space-between; align-items: center; padding: 0 7px 11px; font-size: 11px; color: #ffffffb8; }
+.lock-screen-notification-heading button { background: none; border: 0; padding: 3px; font-size: 11px; }
+.lock-screen-notification { position: relative; margin-bottom: 9px; border-radius: 20px; background: #f7faffed; color: #1d283a; border: 1px solid #fff8; box-shadow: 0 7px 26px #00000010; backdrop-filter: blur(24px); animation: lock-notification-in 220ms ease-out; }
+.lock-screen-notification-open { display: flex; width: 100%; gap: 10px; padding: 16px 14px 18px; text-align: left; background: none; border: 0; border-radius: inherit; }
+.lock-screen-app-icon { flex-shrink: 0; padding-top: 2px; }
+.lock-screen-message { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.lock-screen-app-name { color: #697386; font-size: 10px; }
+.lock-screen-message strong { font-size: 13px; font-weight: 650; }
+.lock-screen-message-body { font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+.lock-screen-message-time { font-size: 9px; color: #778296; flex-shrink: 0; padding-top: 2px; }
+.lock-screen-dismiss { position: absolute; bottom: 7px; right: 7px; border: 0; background: transparent; padding: 7px; opacity: .5; }
+.lock-screen-empty { display: flex; gap: 8px; justify-content: center; align-items: center; color: #ffffff95; padding-top: 32px; font-size: 12px; }
+.lock-screen-unlock-area { position: relative; flex-shrink: 0; height: 130px; display: flex; align-items: center; justify-content: center; touch-action: none; }
+.lock-screen-unlock { display: flex; align-items: center; flex-direction: column; gap: 8px; border: 0; background: transparent; padding: 20px 30px; font-size: 12px !important; letter-spacing: .5px; }
+.lock-screen-unlock:focus:not(:focus-visible) { outline: none; }
+.lock-screen-home-indicator { position: absolute; bottom: 9px; width: 110px; height: 4px; border-radius: 9px; background: #ffffffb3; }
+@keyframes lock-notification-in { from { opacity: 0; transform: translateY(-9px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .lock-screen-notification { animation: none; } }

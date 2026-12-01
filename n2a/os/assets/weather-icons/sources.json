@@ -1,0 +1,205 @@
+{
+  "page": "https://support.apple.com/guide/iphone/learn-the-weather-icons-iph4305794fb/ios/26",
+  "version": "Apple official iPhone user guide, iOS 26",
+  "retrieved": "2026-11-11T08:01:29.929055+00:00",
+  "assets": [
+    {
+      "file": "ICt_Sunrise.png",
+      "name": "An icon symbolizing sunrise.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/78606be71a30b2e518815e252a93cbb1.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "6dc6341663be274f3f035625808ce5bd8e6801da5e867b925e1b52f033b98ea9",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Sunset.png",
+      "name": "An icon symbolizing sunset.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/791abf4ca2e11cf399b0d98c5e28598a.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "126ae66bf0844895e4f48235b7406dcc4ad557f36ad3d70bae9e875f08eb07cf",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Sunny.png",
+      "name": "An icon symbolizing clear or mostly clear.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/575900edccbc7def167f7874c02aeb0b.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "5c9cf8391ed1d9b8c1d1ef1fcbc0b044abb52218c4b2ae64e3d5ad96fedc8d9a",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_PartlySunny.png",
+      "name": "An icon symbolizing partly cloudy.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/67aaf9dbe30989c25cbde6c6ec099213.png",
+      "dimensions": [
+        108,
+        90
+      ],
+      "sha256": "b230ae45a4badf569ab48c43ee97dbab755fc4be0b6f87ee5cc31c3ae97237bc",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Haze.png",
+      "name": "An icon symbolizing haze.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/73ae8300a30e895e3739cd50ade0dfe1.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "260efbf4e4a89b479535bb7b4fc9300a914f4aeabbd2947490d31c9c781bf6d5",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Fog.png",
+      "name": "An icon symbolizing fog.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/d35bb25d12281cd9ee5ce78a98cd2aa7.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "6a928358e43f0b555963c350500a83ac32aa63175442bf7f8b586f13762087e9",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Wind.png",
+      "name": "An icon symbolizing windy or breezy.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/ad9e41c68b6a2671d2bcd843be1baa86.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "981aa1aae3d37b0752cab9de919eccc3f09e2e0708c91f24244ccc65616f2721",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Cloudy.png",
+      "name": "An icon symbolizing cloudy.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/66117fab0f288a2867b340fa2fcde31b.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "503824327ba8468eb34484e0a57d29f56d6b0dbca413336ff11ec0798eb86a6a",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_ThunderBolt.png",
+      "name": "An icon symbolizing thunderstorm.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/efffb1e26f6de5bf5c8adbd872a2933a.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "95b6610a76efbb75209abde94938eb523b05f179b658adbe2164f1fef4e01388",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Rain.png",
+      "name": "An icon symbolizing rain.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/4417bf88c7bbcd8e24fb78ee6479b362.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "9b8a764022d14687249c37cefce696cda3aa1b9c930ff006c8a08acc617eab2a",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_HeavyRain.png",
+      "name": "An icon symbolizing heavy rain.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/451d37e6cea3af4a568110863a1adcf7.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "9f57b0b43e8748e7abef1e0162b5f877090c9b614a4de2c162f804e2d5dd0873",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Drizzle.png",
+      "name": "An icon symbolizing drizzle or freezing drizzle.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/a55fef55bbeb0762a8dd329b4b8ad342.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "950e4245ae0518688d40a43be3c1cbe0eab5bc2d68a7909b9e9ab8cc72d3e8a6",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Snow.png",
+      "name": "An icon symbolizing snow.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/00171e3b54b97dee8c1a2f6a62272640.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "e8c1abdd9b2d2c05f816622e89cb478e126a9d51fe33c5465c6b6ea288b73db1",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_ScatteredSnow.png",
+      "name": "An icon symbolizing heavy snow or blizzard.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/e95fb90fc5a4aac111be78770921beb1.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "ed1470d9060b3c8e68182efb9dad1c0f2b734d66a24d5c1c384b4cc4e07dae0e",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_Sleet.png",
+      "name": "An icon symbolizing freezing rain or sleet.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/9189cb49e806d1ebfeed24f33367143c.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "3d97cb15de67ec28423756322f2e7527b47a1df52848c9c864222f209632876d",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_ClearNight.png",
+      "name": "An icon symbolizing nighttime clear.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/1200cde3569cf69bd80e1ddabc0f15cd.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "fe90d5674b78eaf6e6456f49e3016363f347e8d24d048b6d3ffedcb456dcf305",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_PartlyCloudyNight.png",
+      "name": "An icon symbolizing nighttime partly cloudy.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/17cc1a8a95028b89ba6988ee47eeab29.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "a2d3c05399dd2c1d03491692b03ea8c4bbbbb64e51811a73f7e1061b54537354",
+      "transform": "none"
+    },
+    {
+      "file": "ICt_NightDrizzle.png",
+      "name": "An icon symbolizing nighttime drizzle.",
+      "source": "https://help.apple.com/assets/69F8EBBDF3B89A4F6E0C704C/69F8EBC43862495245036393/en_US/d4b6596291c114305b64056bd92ccee3.png",
+      "dimensions": [
+        96,
+        90
+      ],
+      "sha256": "582946b77315a0304dd6203ff4def08a1608eba5f4a0e81fa209e9b95bc95029",
+      "transform": "none"
+    }
+  ]
+}

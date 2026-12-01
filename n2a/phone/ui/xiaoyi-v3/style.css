@@ -1,0 +1,384 @@
+@import './reference/luma-v9.css';
+/* Adapter only: original V9 coordinates and materials are kept inside one 390 px canvas. */
+[data-ui="xiaoyi-v3"]{--lg-ink:#fff;--lg-secondary:#f0f3fa;--lg-muted:#dbe3ef;--lg-primary:linear-gradient(145deg,#1389ff,#075cde);color-scheme:dark;}
+.xy-surface{position:absolute;inset:0;z-index:1000;overflow:hidden;background:#151521;isolation:isolate;}
+.xy-notifications{z-index:4000;}
+.xy-surface .luma-phone{position:absolute;top:0;left:0;width:390px;border:0;border-radius:0;box-shadow:none;transform:scale(.9230769231);transform-origin:top left;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue','PingFang SC',sans-serif;font-synthesis:none;}
+.luma-phone{box-sizing:border-box;--blue:#066cf2;--line:#ffffff26;--muted:#dbe3ef;--xy-compact-target:32px;}
+.luma-phone button{color:inherit;font:inherit;cursor:pointer;}
+.luma-phone .hardware{height:42px;padding:0 25px;font-size:14px;font-weight:650;position:absolute;inset:0 0 auto;z-index:30;}
+.luma-phone .hardware svg{width:18px;height:14px;}
+.luma-phone .hardware .status-battery{width:28px;}
+.luma-phone .xy-content{position:absolute;inset:42px 0 22px;}
+.luma-phone .xy-scroll{height:100%;overflow:auto;scrollbar-width:none;overscroll-behavior:contain;padding-bottom:84px;}
+.luma-phone .home-page.hub-page{padding:6px 17px 0;gap:7px!important;}
+.luma-phone .brief-toggle{width:100%;text-align:left;background:none;display:block;padding:11px 15px 7px;min-height:40px;}
+.luma-phone .brief-toggle-header>span:last-child{display:flex;align-items:center;gap:5px;}
+.luma-phone .quick-allow{display:flex;align-items:center;justify-content:center;flex:none;min-width:49px;min-height:var(--xy-compact-target);padding:0 0 0 4px;background:none;border:0;}
+.luma-phone .quick-allow>span{min-width:45px;font-size:11px;line-height:1.2;font-weight:600;padding:3px 9px;border-radius:16px;white-space:nowrap;}
+.luma-phone button:disabled{cursor:default;}
+.luma-phone .quick-allow:disabled>span{opacity:.6;}
+.luma-phone .advice-line{display:flex;align-items:center;gap:6px;min-width:0;min-height:var(--xy-compact-target);}
+.luma-phone .advice-peek{display:flex;align-items:center;gap:4px;flex:1;min-width:0;min-height:var(--xy-compact-target);padding:2px 0;border:0;background:none;text-align:left;font-size:11px;line-height:1.4;}
+.luma-phone .advice-peek>span:last-child{display:block;min-width:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.luma-phone .xy-approval-now{padding:0;}
+.luma-phone .xy-approval-now .advice-peek{font-size:10px;}
+.luma-phone .notification-face{border-radius:25px;}
+.luma-phone .notification-face>.notification-cover{background:transparent;border:0;box-shadow:none;backdrop-filter:none;padding:15px 14px 5px;}
+.luma-phone .notification-face:not(:has(.notification-agent))>.notification-cover{padding-bottom:15px;}
+.luma-phone .notification-original>.notification-cover{border:0;background:none;box-shadow:none;backdrop-filter:none;}
+.luma-phone .app-badge{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;overflow:hidden;color:#fff!important;border:0;background:#ffffff18;border-radius:9px;box-shadow:none;}
+.luma-phone .app-badge[data-artwork=true]{background:transparent;}
+.luma-phone .app-badge img{display:block;width:100%;height:100%;object-fit:contain;}
+.luma-phone .app-badge svg{width:19px;height:19px;}
+.luma-phone .app-badge[data-app=arxiv]{background:#fff;}
+.luma-phone .app-badge.app-badge-compact{width:14px;height:14px;border-radius:3px;}
+.luma-phone .app-badge.app-badge-compact svg{width:12px;height:12px;}
+.luma-phone .xy-brand-source{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;}
+.luma-phone .brief-row-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px;}
+.luma-phone .chat-avatar>.app-badge{width:44px;height:44px;background:transparent;}
+.luma-phone .command>button>.app-badge{width:24px;height:24px;background:transparent;}
+.luma-phone .xy-approval-detail.agent-approval-card{padding:0;border:0;border-radius:0;background:none;box-shadow:none;backdrop-filter:none;}
+.luma-phone .xy-approval-detail textarea.direct-draft{width:100%;resize:vertical;display:block;min-height:29px;font-size:12px;line-height:1.55;padding:4px 6px;border-radius:8px;margin-top:5px;border:1px solid var(--clear-edge);}
+.luma-phone .xy-approval-toggle{display:flex;align-items:center;gap:6px;width:100%;min-height:32px;padding:0;border:0;background:none;text-align:left;font-size:11px;font-weight:550;line-height:1.4;}
+.luma-phone .xy-approval-toggle>span{flex:1;min-width:0;}
+.luma-phone .xy-approval-toggle>svg{flex:none;}
+.luma-phone.large-text .xy-approval-toggle{min-height:48px;font-size:15px;}
+.luma-phone .xy-action-body{font-size:12px;line-height:1.65;margin:5px 0;}
+.luma-phone .xy-change{font-size:10px;line-height:1.6;margin-top:6px;}
+.luma-phone .xy-change>summary{min-height:30px;cursor:pointer;}
+.luma-phone .xy-change p{font-size:11px;}
+.luma-phone .xy-options{border:0;padding:5px 0;margin:0;}
+.luma-phone .xy-options legend{font-size:10px;}
+.luma-phone .xy-options label{display:flex;align-items:flex-start;gap:8px;padding:9px 0;font-size:12px;line-height:1.6;}
+.luma-phone .xy-options input{margin-top:3px;accent-color:#1389ff;}
+.luma-phone .xy-receipt{font-size:10px;margin:8px 0;}
+.luma-phone .brief-row-title .text-button{font-size:9px;min-height:24px;flex:none;}
+.luma-phone .xy-detail.overlay{background:transparent;inset:42px 0 0;padding:0 12px 22px;z-index:45;}
+.luma-phone:has(.xy-detail)>.xy-content,.luma-phone:has(.xy-detail)>.xy-chat{visibility:hidden;pointer-events:none;}
+.luma-phone .xy-detail .sheet{padding:0 3px;}
+.luma-phone .xy-detail .sheet-body{flex:1;min-height:0;}
+.luma-phone .sheet .glass-panel .glass-panel{border:0;box-shadow:none;background:none;padding:0;margin:0;}
+.luma-phone .sheet .glass-panel .glass-panel::before{display:none;}
+.luma-phone .domain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;}
+.luma-phone .domain-card{border-radius:24px;min-width:0;}
+.luma-phone .domain-main,.luma-phone .xy-card-open{display:block;width:100%;text-align:left;background:transparent;min-width:0;padding:11px 12px 8px;}
+.luma-phone .domain-label{display:flex;align-items:center;gap:6px;font-size:10px;line-height:1.5;}
+.luma-phone .domain-label>b{font-weight:550;flex:1;}
+.luma-phone .domain-label>svg{width:13px;height:13px;}
+.luma-phone .domain-label>small{font-size:8px;}
+.luma-phone .domain-card h3{font-size:15px;line-height:1.4;font-weight:600;margin:10px 0 5px;}
+.luma-phone .native-agents h3{font-size:12px;}
+.luma-phone .finance-chart{display:block;width:100%;height:35px!important;stroke-linejoin:round;}
+.luma-phone .xy-test-result{margin-top:9px;}
+.luma-phone .xy-test-result>div{height:3px;border-radius:2px;background:#ffffff26;overflow:hidden;}
+.luma-phone .xy-test-result i{display:block;height:100%;background:#a0f1d6;}
+.luma-phone .xy-test-result>small{display:block;margin-top:5px;font-size:9px;color:var(--clear-secondary);}
+.luma-phone .arrival{font-size:26px;line-height:1.2;margin-top:8px;letter-spacing:-1px;}
+.luma-phone .arrival small{display:block;font-size:9px;margin-top:5px;letter-spacing:0;}
+.luma-phone .calendar-item b{display:block;font-size:11px;line-height:1.5;}
+.luma-phone .calendar-item small{display:block;font-size:8px;line-height:1.5;}
+.luma-phone .calendar-item time{font-size:11px;min-width:37px;}
+.luma-phone .native-calendar.calendar-card{padding:10px 11px;}
+.luma-phone .native-calendar .xy-card-open{padding:0;}
+.luma-phone .agents-card,.luma-phone .briefing-widget{grid-column:1/-1;}
+.luma-phone .xy-compact .domain-grid{display:flex;flex-direction:column;}
+.luma-phone .xy-compact .domain-main{padding:12px;}
+.luma-phone .xy-compact .finance-value{font-size:20px;}
+.luma-phone .native-hub .xy-domain-placeholder .domain-main{min-height:102px;}
+.luma-phone .native-hub .xy-domain-placeholder.briefing-widget .domain-main{min-height:85px;}
+.luma-phone .native-hub .xy-domain-placeholder .hub-context{font-size:10px;line-height:1.6;}
+.luma-phone .native-hub .xy-domain-placeholder .hub-conclusion{font-size:13px;line-height:1.5;}
+.luma-phone .native-hub .xy-compact-domains .domain-main{display:flex;align-items:center;gap:9px;min-height:50px;padding:11px 12px;}
+.luma-phone .xy-compact-domains .domain-label{flex:0 0 72px;}
+.luma-phone .xy-compact-domains .xy-compact-summary{flex:1;min-width:0;font-size:12px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.luma-phone .xy-compact-domains .domain-main>svg{flex:none;}
+.luma-phone.large-text .native-hub .xy-domain-placeholder :is(.hub-conclusion,.hub-context){font-size:15px;}
+.luma-phone.large-text .xy-compact-domains .domain-label{flex-basis:86px;font-size:15px;}
+.luma-phone.large-text .xy-compact-domains .xy-compact-summary{font-size:15px;white-space:normal;overflow-wrap:anywhere;}
+.luma-phone .xy-source-message{border-top:1px solid var(--clear-line);padding:10px 0;}
+.luma-phone .xy-source-message small{font-size:9px;}
+.luma-phone .xy-chat{position:absolute;inset:42px 0 22px;padding:0 15px 0;height:auto;}
+.luma-phone .xy-chat.sheet>h2{font-size:16px;letter-spacing:2px;margin:0 0 10px;}
+.luma-phone .xy-chat .sheet-top{height:42px;}
+.luma-phone .xy-chat .chat-greeting{padding:5px 5px 18px;}
+.luma-phone .xy-chat-suggestion-title{display:flex;align-items:center;gap:8px;padding:12px 13px 0;}
+.luma-phone .xy-chat-suggestion-title .app-badge{width:25px;height:25px;border-radius:8px;font-size:11px;}
+.luma-phone .xy-chat-suggestion-title b{font-size:13px;font-weight:600;}
+.luma-phone .xy-chat .notification-agent{padding:0 13px 8px 46px;}
+.luma-phone .xy-chat .advice-peek{font-size:12px;}
+.luma-phone .xy-chat .chat-send svg{transform:none;}
+.luma-phone .xy-chat .chat-send:disabled{opacity:.45;}
+.luma-phone .xy-history{margin-top:16px;}
+.luma-phone .xy-history>summary{font-size:11px;line-height:30px;cursor:pointer;}
+.luma-phone .xy-transcript.n2a-conversation{padding:0;overflow:visible;display:block;}
+.luma-phone .xy-transcript .n2a-chat-message{padding:0;margin:12px 0;}
+.luma-phone .xy-transcript .n2a-chat-message img{display:none;}
+.luma-phone .xy-transcript .n2a-chat-message>p{max-width:100%;padding:10px 12px;background:#ffffff18;box-shadow:none;border:1px solid var(--clear-line);border-radius:18px;font-size:13px;line-height:1.7;backdrop-filter:none;color:#fff;}
+.luma-phone .xy-transcript .n2a-chat-message.user>p{background:#ffffff28;}
+.luma-phone .xy-transcript .n2a-message-delivery{font-size:10px;}
+.luma-phone .large-text .domain-grid,.luma-phone.large-text .domain-grid{grid-template-columns:1fr;}
+.luma-phone.large-text .domain-card{grid-column:1;}
+.luma-phone.large-text .xy-approval-detail textarea{font-size:16px;}
+.luma-phone.large-text .advice-peek>span:last-child{white-space:normal;}
+.luma-phone.large-text .xy-chat-suggestion-title b{font-size:16px;}
+.luma-phone .brief-news-row{background:transparent;border:0;color:inherit;}
+.luma-phone .brief-news-group>header{display:flex;justify-content:space-between;align-items:center;}
+.luma-phone .brief-news-group>header>span{font-size:10px;}
+.luma-phone .brief-rank{font-size:11px;min-width:14px;}
+.luma-phone .brief-row-meta{display:block;margin-top:5px;}
+@media(prefers-contrast:more){.luma-phone{--clear-fill:#263043;--clear-edge:#c6d0e4;--clear-input:#111c30;--clear-shadow:none;}.luma-phone .refractive::before{background:var(--clear-fill)!important;backdrop-filter:none!important;}}
+@supports not (backdrop-filter:blur(1px)){.luma-phone{--clear-fill:#263043;}}
+/* Preserve original selector specificity when scoping the imported stylesheet. */
+.luma-phone .quick-allow:disabled{opacity:1;}
+.luma-phone .quick-allow:disabled>span{opacity:.75;}
+.luma-phone .command,.luma-phone .chat-composer{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;}
+.luma-phone .advice-peek{font-size:11px;}
+.luma-phone .notification-cover-copy>p{font-size:13px;}
+
+/* One notification reading grid, shared with source-backed chat suggestions. */
+.luma-phone .home-page.lock-page{padding:8px 13px 0;gap:10px;}
+.luma-phone .lock-page .lock-header{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:0;min-height:0;}
+.luma-phone .lock-header .surface-nav{order:-1;align-self:flex-end;min-height:36px;}
+.luma-phone .lock-time{text-align:center;padding:6px 0 20px;color:#f7f8ff;text-shadow:0 2px 18px #070e2333;}
+.luma-phone .lock-time .lock-date{font-size:16px;font-weight:550;line-height:24px;letter-spacing:.1px;margin:0;color:inherit;}
+.luma-phone .lock-time .clock{display:block;font-size:88px;font-weight:600;line-height:1.08;letter-spacing:-4px;font-variant-numeric:tabular-nums;margin:1px 0 0;}
+.luma-phone .is-quiet .quiet-peek{text-align:center;margin:26px 0 0;padding:0;font-size:13px;line-height:1.6;color:var(--clear-secondary,#dbe3ef);}
+.luma-phone.large-text .lock-time .lock-date{font-size:20px;line-height:28px;}
+.luma-phone.large-text .is-quiet .quiet-peek{font-size:17px;}
+/* Keep context readable above the raised capsule; the clock remains present. */
+.xy-notifications[data-keyboard-open] .lock-time{padding:0 0 10px;}
+.xy-notifications[data-keyboard-open] .lock-time .clock{font-size:52px;letter-spacing:-2px;}
+.luma-phone .notification-group{margin-bottom:7px;}
+.luma-phone .notification-group.stacked:not(.open){margin-bottom:16px;}
+.luma-phone .notification-group.stacked::before{bottom:-5px;left:7px;right:7px;height:20px;}
+.luma-phone .notification-group.stacked::after{bottom:-9px;left:14px;right:14px;height:20px;}
+.luma-phone .notification-group.stacked.open::before,.luma-phone .notification-group.stacked.open::after{content:none;}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion){--notification-inset:12px;--notification-icon:34px;--notification-gap:10px;--notification-copy:calc(var(--notification-inset) + var(--notification-icon) + var(--notification-gap));border-radius:23px;}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion)>.notification-cover,
+.luma-phone .notification-face:not(:has(.notification-agent))>.notification-cover{
+  display:flex;align-items:center;gap:var(--notification-gap);padding:8px var(--notification-inset);min-height:0;
+  text-align:left;width:100%;border:0;background:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;
+}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion):has(.notification-agent)>.notification-cover{padding-top:8px;padding-bottom:0;min-height:0;}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion)>.notification-cover::before{content:none;}
+.luma-phone .notification-icon{position:relative;display:flex;align-items:center;flex:0 0 var(--notification-icon);width:var(--notification-icon);}
+.luma-phone .notification-icon .app-badge{width:var(--notification-icon);height:var(--notification-icon);border-radius:8px;}
+.luma-phone .notification-count{position:absolute;right:-4px;top:-5px;min-width:15px;height:15px;padding:0 3px;display:grid;place-items:center;background:#edf2fa;color:#344151;border-radius:9px;font-size:9px;font-weight:650;line-height:15px;box-shadow:0 1px 3px #0002;text-shadow:none;}
+.luma-phone .notification-cover-copy{display:block;flex:1;min-width:0;}
+.luma-phone .notification-cover-copy .notification-meta{display:flex;align-items:baseline;gap:8px;margin:0 0 2px;font-size:13px;line-height:1.35;}
+.luma-phone .notification-cover-copy .notification-title{display:block;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650;font-size:13px;color:var(--clear-ink)!important;}
+.luma-phone .notification-meta time{flex:none;font-size:10px;line-height:1.4;color:var(--clear-muted);font-weight:400;white-space:nowrap;}
+.luma-phone .notification-body{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;font-size:13px;line-height:1.38;color:var(--clear-ink);}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion)>.notification-agent{padding:0 var(--notification-inset) 2px var(--notification-copy);margin:0;border:0;}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion) .advice-peek>span:last-child{display:block;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion)>.notification-agent.advice-collapsed{padding-left:var(--notification-inset);}
+.luma-phone .advice-peek>.advice-mark{display:inline-flex;align-items:center;justify-content:center;flex:none;width:14px;margin-right:2px;opacity:.85;}
+.luma-phone .advice-peek>.advice-mark svg{width:12px;height:12px;}
+/* Expanded cards need their own edge spacing after the secondary footer was removed. */
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion)>.notification-agent.advice-expanded{padding:8px var(--notification-inset) 12px var(--notification-copy);}
+.luma-phone .advice-expanded .advice-peek>span:last-child{white-space:normal!important;overflow:visible!important;}
+.luma-phone .notification-group-items{padding:6px 0 0;}
+.luma-phone .notification-original{margin-bottom:6px;}
+.luma-phone .notification-group.open{border:0;padding:0;background:transparent;}
+.luma-phone .notification-group-items>.text-button{display:block;width:100%;min-height:48px;text-align:center;}
+.luma-phone .brief-folded .brief-peek-open{font-size:12px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.luma-phone .brief-peek-row{gap:8px;min-width:0;}
+.luma-phone .brief-peek-open{min-width:0;}
+
+/* Chat has the same source/title/body/action columns, with a compact greeting. */
+.luma-phone .xy-chat{padding:0 13px;}
+.luma-phone .xy-chat-header.sheet-top{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;height:48px;margin-bottom:4px;}
+.luma-phone .xy-chat-header h2{margin:0;font-size:16px;line-height:1.4;font-weight:600;text-align:center;letter-spacing:0;}
+.luma-phone .xy-chat-header .close{grid-column:1;width:40px;height:40px;min-height:40px;}
+.luma-phone .xy-chat .chat-greeting{display:grid;grid-template-columns:44px 1fr;column-gap:10px;row-gap:4px;align-items:center;padding:8px 5px 18px;}
+.luma-phone .xy-chat .chat-greeting .chat-avatar{grid-column:1;grid-row:1/3;width:44px;height:44px;background:none;box-shadow:none;border:0;}
+.luma-phone .xy-chat .chat-greeting h3{grid-column:2;margin:0!important;font-size:24px!important;line-height:1.25;letter-spacing:-.5px;}
+.luma-phone .xy-chat .chat-greeting p{grid-column:2;margin:0;max-width:none;font-size:11px;line-height:1.45;}
+.luma-phone .xy-chat .chat-suggestion{margin-bottom:7px;}
+.luma-phone .xy-chat .chat-background{margin:8px 0;}
+.luma-phone .xy-chat .chat-prompts{gap:6px;}
+.luma-phone .xy-chat .xy-history{margin-top:12px;}
+.luma-phone .xy-chat .xy-approval-detail .prepared-result{padding:0;background:none;border:0;box-shadow:none;}
+.luma-phone .xy-chat .xy-approval-detail textarea.direct-draft{padding:6px 8px;}
+.luma-phone .notification-cover:focus-visible,.luma-phone .advice-peek:focus-visible{outline:2px solid #a9d6ff;outline-offset:-2px;}
+.luma-phone.large-text .notification-cover-copy .notification-title{font-size:17px;white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;}
+.luma-phone.large-text .notification-body{font-size:17px;line-height:1.4;-webkit-line-clamp:3;}
+.luma-phone.large-text .notification-meta time{font-size:12px;}
+.luma-phone.large-text :is(.notification-face,.notification-original,.chat-suggestion) .advice-peek{font-size:15px;}
+.luma-phone.large-text :is(.notification-face,.notification-original,.chat-suggestion) .advice-peek>span:last-child{white-space:normal;overflow:visible;}
+.luma-phone.large-text .brief-folded .brief-peek-open{font-size:16px;white-space:normal;}
+.luma-phone.large-text .xy-chat .chat-greeting p{font-size:15px;}
+.luma-phone.large-text .quick-allow>span{font-size:13px;}
+
+.luma-phone .notification-agent .prepared-result{padding:0;background:none;border:0;box-shadow:none;margin-top:0;}
+.luma-phone .xy-advice-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.luma-phone .xy-advice-footer>.text-button{min-height:48px;font-size:11px;padding:0;}
+.luma-phone.large-text .xy-advice-footer>.text-button{font-size:14px;}
+.luma-phone.reduce-transparency .app-badge[data-artwork=false]{color:var(--clear-ink)!important;background:#e4ebf5;}
+.luma-phone .xy-approval-detail textarea.direct-draft{field-sizing:content;max-height:240px;}
+.luma-phone.large-text .xy-approval-detail textarea.direct-draft{font-size:17px;line-height:1.5;min-height:84px;}
+@media(prefers-contrast:more){.luma-phone .app-badge[data-artwork=false]{color:var(--clear-ink)!important;background:var(--clear-inner);}}
+
+/* In-place conversation: one quiet glass dock, never a new screen. */
+.luma-phone .home-dock.xy-inline{display:flex;flex-direction:column;gap:8px;z-index:40;}
+.luma-phone .xy-inline-feedback-layer{position:absolute;left:0;right:0;bottom:calc(100% + 8px);display:flex;flex-direction:column;gap:8px;}
+.luma-phone .xy-inline .command{margin:0;}
+.luma-phone .xy-inline .xy-hold-target{touch-action:none;user-select:none;-webkit-user-select:none;}
+.luma-phone .xy-inline .command>button:first-child{min-width:0;flex:1;gap:10px;min-height:56px;font-size:15px;text-align:left;}
+.luma-phone .xy-inline .command>button:first-child>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.luma-phone .xy-command-feedback,.luma-phone .xy-command-peek{background:linear-gradient(135deg,#364356ce,#202737e8);border:1px solid #ffffff38;box-shadow:inset 0 1px 0 #ffffff2b,0 8px 22px #0002;backdrop-filter:blur(25px) saturate(1.3);border-radius:25px;color:#fff;}
+.luma-phone .xy-command-feedback{padding:7px 15px 13px;max-height:300px;overflow:auto;overscroll-behavior:contain;}
+.luma-phone .xy-command-feedback>header{display:flex;align-items:center;gap:7px;font-size:12px;}
+.luma-phone .xy-command-feedback>header>b{font-weight:550;flex:1;}
+.luma-phone .xy-command-feedback>header>button{display:grid;place-items:center;flex:none;min-width:48px;min-height:48px;margin:-5px 0;}
+.luma-phone .xy-command-echo{font-size:12px;color:#cdd6e6;margin-bottom:6px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.luma-phone .xy-command-answer{font-size:15px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;}
+.luma-phone .xy-command-answer.is-brief{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;}
+.luma-phone .xy-inline-more,.luma-phone .xy-command-retry{min-height:48px;font-size:12px;color:#b9dcff;}
+.luma-phone .xy-command-proposal{display:flex;align-items:center;gap:8px;border-top:1px solid #ffffff20;margin-top:8px;padding-top:4px;}
+.luma-phone .xy-command-proposal>button:first-child{flex:1;min-width:0;text-align:left;font-size:12px;line-height:1.5;}
+.luma-phone .xy-inline-limitation{display:block;font-size:10px;line-height:1.5;color:#c5cfdf;padding:6px 0 0;}
+.luma-phone .xy-voice-feedback{display:flex;align-items:center;gap:12px;padding:12px 0 5px;}
+.luma-phone .xy-voice-feedback b{display:block;font-size:16px;font-weight:550;}
+.luma-phone .xy-voice-feedback small{display:block;font-size:12px;color:#d1dbea;margin-top:5px;}
+.luma-phone .xy-command-peek{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 15px;font-size:12px;}
+.luma-phone .xy-command-peek>span{flex:1;text-align:left;}
+.luma-phone .xy-command-peek-row{position:relative;display:flex;min-width:0;}
+.luma-phone .xy-command-peek-row>.xy-command-peek{flex:1;min-width:0;padding-right:52px;}
+.luma-phone .xy-command-hide{position:absolute;right:0;top:0;bottom:0;display:grid;place-items:center;width:48px;min-height:48px;border:0;background:transparent;}
+.luma-phone.large-text .xy-inline .command>button:first-child{font-size:17px;}
+.luma-phone.reduce-transparency :is(.xy-command-feedback,.xy-command-peek){background:#263244;backdrop-filter:none;}
+@supports not (backdrop-filter:blur(1px)){.luma-phone :is(.xy-command-feedback,.xy-command-peek){background:#263244;}}
+/* Preserve wallpaper geometry when the keyboard lifts the input surface. */
+.xy-surface .luma-phone::before{height:866.6667px;bottom:auto;}
+.luma-phone :is(.xy-command-feedback,.xy-command-peek){background:linear-gradient(135deg,#3b43576b,#172134a3);}
+.luma-phone.reduce-transparency :is(.xy-command-feedback,.xy-command-peek){background:#263244;}
+.luma-phone .xy-command-feedback{transition:opacity .22s ease,transform .22s ease;}
+.luma-phone .xy-command-feedback.is-receding{opacity:0;transform:translateY(5px);pointer-events:none;}
+.luma-phone .xy-command-result{display:flex;gap:8px;align-items:center;width:100%;min-height:48px;text-align:left;font-size:13px;}
+.luma-phone .xy-command-result>span{flex:1;min-width:0;}
+.luma-phone .xy-command-result>small{font-size:11px;color:#c4def9;}
+@supports not (backdrop-filter:blur(1px)){.luma-phone :is(.xy-command-feedback,.xy-command-peek){background:#263244;}}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.luma-phone :is(.xy-command-feedback,.xy-command-peek){background:#263244;backdrop-filter:none;}}
+
+/* The existing capsule lifts with the keyboard; only its label becomes editable. */
+.luma-phone .xy-inline-command.is-typing{display:flex;align-items:center;gap:10px;padding-left:14px;min-height:68px;}
+.luma-phone .xy-inline-command.is-typing>.app-badge{width:24px;height:24px;background:transparent;}
+.luma-phone .xy-inline-command textarea{display:block;flex:1;min-width:0;min-height:24px;max-height:96px;padding:0;margin:0;color:var(--clear-ink,#fff);background:transparent;border:0;border-radius:0;box-shadow:none;resize:none;font-size:15px;line-height:24px;user-select:text;}
+.luma-phone .xy-inline-command textarea::placeholder{color:var(--clear-secondary,#dbe3ef);opacity:1;}
+.luma-phone .xy-inline-command textarea:focus-visible{outline:none;box-shadow:none;}
+.luma-phone .xy-inline-command.is-typing:focus-within{border-color:#ffffffb3;}
+.luma-phone .xy-inline-command .mic{min-width:48px;min-height:48px;width:48px;height:48px;flex:none;}
+.luma-phone .xy-inline-command .xy-send{background:linear-gradient(145deg,#168bff,#0664e9);color:#fff!important;}
+.luma-phone .xy-inline-command .xy-send:disabled{background:#ffffff16;opacity:.55;}
+.luma-phone .xy-inline-scope{display:flex;align-items:center;gap:6px;padding:0 12px;font-size:11px;color:#edf3ff;text-shadow:0 1px 4px #000;}
+.luma-phone .xy-inline-scope>span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.luma-phone .xy-inline-scope>button{display:grid;place-items:center;min-width:48px;min-height:48px;}
+.luma-phone .xy-inline-limitation{padding:0 12px;font-size:10px;line-height:1.4;color:#edf3ff;text-shadow:0 1px 4px #000;}
+.luma-phone.large-text .xy-inline-command textarea{font-size:19px;line-height:28px;}
+.luma-phone.large-text .xy-command-answer{font-size:19px;}
+.luma-phone:has(.xy-inline.is-editing) .xy-scroll{padding-bottom:132px;}
+
+/* One decision surface: actual recipient/action, exact short draft, then Allow. */
+.luma-phone .xy-decision-row{align-items:center;padding:0;gap:8px;width:100%;}
+.luma-phone .brief-folded .xy-decision-copy,.luma-phone .xy-decision-copy{display:block;flex:1;min-width:0;white-space:normal;overflow:visible;text-overflow:clip;text-align:left;padding:0;}
+.luma-phone .xy-decision-title{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:600;line-height:1.4;color:var(--clear-ink,#fff);}
+.luma-phone .xy-decision-title>.app-badge{width:16px;height:16px;flex:none;border-radius:4px;}
+.luma-phone .xy-decision-title>.app-badge svg{width:13px;height:13px;}
+.luma-phone .xy-decision-title>span:last-child{min-width:0;overflow-wrap:anywhere;}
+.luma-phone .xy-decision-body{display:block;margin-top:2px;font-size:11px;line-height:1.5;color:var(--clear-ink,#fff);white-space:pre-wrap;overflow-wrap:anywhere;}
+.luma-phone .xy-decision-body.is-excerpt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;}
+.luma-phone .notification-agent .advice-peek>span.xy-action-request,.luma-phone .xy-decision-body.xy-action-request{display:block;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;-webkit-line-clamp:unset;}
+.luma-phone .xy-command-proposal .xy-decision-row{border:0;margin:0;padding:0;}
+.luma-phone.large-text .xy-decision-title{font-size:17px;}
+.luma-phone.large-text .xy-decision-title>.app-badge{width:19px;height:19px;}
+.luma-phone.large-text .xy-decision-body{font-size:15px;}
+
+/* Compact shared surfaces: remove added padding, keep readable type and 48 px controls. */
+.luma-phone .home-dock.xy-inline .command{min-height:50px;padding:0 5px 0 12px;border-radius:26px;}
+.luma-phone .xy-inline .command>button:first-child{min-height:48px;}
+.luma-phone .xy-inline-command.is-typing{min-height:50px;padding-left:14px;}
+.luma-phone .xy-inline-command>.mic{position:relative;background:transparent!important;box-shadow:none;border:0;}
+.luma-phone .xy-inline-command>.mic::before{content:'';position:absolute;inset:6px;border-radius:50%;background:#ffffff26;box-shadow:inset 0 1px 1px #ffffff99;border:1px solid #ffffff45;pointer-events:none;}
+.luma-phone .xy-inline-command>.mic svg{position:relative;width:18px;height:18px;}
+.luma-phone .xy-inline-command>.xy-send::before{background:linear-gradient(145deg,#168bff,#0664e9);}
+.luma-phone .xy-inline-command>.xy-send:disabled::before{background:#ffffff16;}
+.luma-phone .brief-peek-lines{padding-top:4px;padding-bottom:8px;}
+.luma-phone .brief-peek-lines>.xy-decision-row+.xy-decision-row{margin-top:8px;}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion)>.notification-cover{min-height:0;padding-top:8px;}
+.luma-phone .lock-page{gap:10px;}
+
+/* Compact density belongs to the shared component, not the page containing it.
+   Whole drafts and expanded forms remain intrinsic; large text restores 48 px targets. */
+.luma-phone .notification-agent.advice-collapsed{padding:0;}
+.luma-phone :is(.notification-face,.notification-original,.chat-suggestion)>.notification-agent.advice-collapsed{padding:0 var(--notification-inset);}
+.luma-phone.large-text{--xy-compact-target:48px;}
+.luma-phone.large-text .notification-agent .advice-peek{font-size:15px;}
+.luma-phone.large-text .chat-composer textarea{font-size:17px;line-height:1.5;}
+.luma-phone.large-text .chat-composer button{width:48px;height:48px;min-height:48px;}
+
+/* Now: matter + exact draft, one batch affordance; individual actions remain expanded. */
+.luma-phone .xy-now-header{display:flex;align-items:center;gap:8px;padding:4px 12px 0 0;}
+.luma-phone .xy-now-header>.brief-toggle{flex:1;min-width:0;width:auto;padding:7px 0 7px 14px;min-height:36px;}
+.luma-phone .xy-now-header .brief-toggle-header{justify-content:flex-start;gap:7px;}
+.luma-phone .xy-now-header>.quick-allow{padding:0;min-width:68px;}
+.luma-phone .xy-now-header>.quick-allow>span{padding:4px 10px;}
+.luma-phone .xy-now-row .xy-decision-title{align-items:flex-start;}
+.luma-phone .xy-now-row .xy-decision-title>.app-badge{margin-top:1px;}
+.luma-phone .xy-now-row .xy-decision-title>span:last-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.luma-phone .xy-now-batch-note{font-size:11px;line-height:1.5;margin:4px 14px 8px;color:var(--clear-secondary);}
+.luma-phone.large-text .xy-now-batch-note{font-size:15px;}
+
+/* The shared Xiaoyi capsule in normal desktop layout, with no second phone canvas. */
+/* Static hosts anchor feedback to the whole bottom dock, above the pinned Apps. */
+.luma-phone.xy-launcher-composer{position:static;inset:auto;width:auto;max-width:100%;min-width:0;height:auto;min-height:0;max-height:none;margin:0;padding:0;zoom:1;border:0;border-radius:0;box-shadow:none;background:transparent;overflow:visible;transform:none;}
+.luma-phone.xy-launcher-composer::before,.luma-phone.xy-launcher-composer::after{display:none;}
+.luma-phone.xy-launcher-composer .home-dock.xy-inline{position:static;inset:auto;width:100%;padding:0;}
+.luma-phone.xy-launcher-composer .xy-inline-feedback-layer{left:14px;right:14px;}
+.luma-phone.xy-launcher-composer .xy-command-feedback{max-height:240px;}
+.luma-phone.xy-launcher-composer .xy-inline .command>button:first-child{font-size:.9375rem;}
+.luma-phone.xy-launcher-composer .xy-inline-command textarea{font-size:.9375rem;}
+
+/* A resident system page: no modal dimmer, re-mount or click-through when off-screen. */
+.xy-surface[data-resident-page]{transform:translateX(-100%);visibility:hidden;pointer-events:none;transition:transform .24s ease,visibility 0s linear .24s;}
+.xy-surface[data-resident-page][data-page-active=true]{transform:translateX(0);visibility:visible;pointer-events:auto;transition:transform .24s ease;}
+/* An overlay entry replaces the outgoing full-screen surface in the same paint.
+   A desktop slide here would expose the launcher after the shade unmounts. */
+.xy-surface[data-resident-page][data-page-active=true][data-page-entry=overlay]{transition:none;}
+/* All Xiaoyi surfaces share the displayed launcher wallpaper, including detail. */
+.xy-surface .luma-phone::before,.xy-surface .luma-phone::after,.xy-surface .luma-phone .overlay{background-image:linear-gradient(var(--wallpaper-shade),var(--wallpaper-shade)),var(--xy-launcher-wallpaper);}
+.launcher-resident-panel{transition:transform .24s ease;}
+.launcher-resident-panel[data-page-shifted=true]{transform:translateX(100%);}
+@media(prefers-reduced-motion:reduce){.xy-surface[data-resident-page],.xy-surface[data-resident-page][data-page-active=true],.launcher-resident-panel{transition:none;}}
+/* Native-width home capsule: percentages never mix with a second CSS zoom. */
+.luma-phone.xy-launcher-composer .home-dock.xy-inline{box-sizing:border-box;max-width:100%;min-width:0;}
+.luma-phone.xy-launcher-composer .home-dock.xy-inline .command{box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:46px;padding:0 5px 0 11px;}
+.luma-phone.xy-launcher-composer .xy-inline .command>button:first-child{min-height:44px;font-size:.875rem;}
+.luma-phone.xy-launcher-composer .xy-inline-command>.mic{width:44px;min-width:44px;height:44px;min-height:44px;}
+.luma-phone.xy-launcher-composer .command>button>.app-badge,.luma-phone.xy-launcher-composer .xy-inline-command>.app-badge{width:22px;height:22px;}
+.luma-phone.xy-launcher-composer .xy-inline-command textarea{font-size:.875rem;line-height:22px;min-height:22px;}
+.luma-phone.xy-launcher-composer.large-text .xy-inline .command>button:first-child,.luma-phone.xy-launcher-composer.large-text .xy-inline-command textarea{font-size:17px;}
+
+/* A single passive indicator belongs to the phone viewport, never resized page content. */
+.xy-navigation-indicator{position:absolute;z-index:6000;bottom:8px;left:50%;width:104px;height:4px;transform:translateX(-50%);border-radius:5px;background:#effaffd9;box-shadow:0 1px 3px #07344930;pointer-events:none;}
+.xy-navigation-indicator[data-keyboard-open=true]{background:#00000055;box-shadow:none;}
+
+/* Native hosts receive the compact approval language, never a nested phone canvas. */
+.luma-phone.xy-approval-host{position:relative;inset:auto;width:100%;height:auto;min-height:0;border:0;border-radius:0;transform:none;box-shadow:none;background:transparent;overflow:visible;isolation:auto;}
+.luma-phone.xy-approval-host::before{content:none;}
+
+/* The complete empty input is a voice target; filled text keeps native editing. */
+.luma-phone :is(.xy-inline-command,.chat-composer)[data-voice-empty=true]{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;}
+.luma-phone :is(.xy-inline-command,.chat-composer)[data-voice-empty=true] textarea{touch-action:none;-webkit-touch-callout:none;}
+.luma-phone :is(.xy-inline-command,.chat-composer)[data-voice-phase=listening]{border-color:#9aceffb3;box-shadow:inset 0 0 0 1px #8fc4ff4d,0 0 18px #5dafff24;}
+.luma-phone .xy-voice-symbol{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#80baff26;color:#c4e2ff;flex:none;}
+.luma-phone .xy-chat-voice-feedback{padding:0 14px 10px;margin-bottom:8px;border-radius:22px;background:#24324b9c;border:1px solid #ffffff30;color:#fff;}
+.luma-phone .xy-chat .xy-chat-voice-feedback .xy-voice-feedback{margin:0;}
+.luma-phone.reduce-transparency .xy-chat-voice-feedback{background:#263244;}
+/* Source-linked information remains inspectable without inventing an action. */
+.luma-phone .xy-source-insight{padding:0 var(--notification-inset) 7px;}
+.luma-phone .xy-source-insight>.advice-peek{display:flex;align-items:center;gap:5px;width:100%;min-height:32px;text-align:left;}
+.luma-phone .xy-source-insight>.advice-peek>span{flex:1;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal;}
+.luma-phone .xy-source-insight>.advice-peek>svg{flex-shrink:0;}
+.luma-phone .xy-now-insight .xy-decision-body{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}

@@ -1,0 +1,695 @@
+[
+  {
+    "id": "alipay",
+    "packageName": "com.eg.android.AlipayGphone",
+    "file": "alipay.png",
+    "publisher": "Alipay (Hangzhou) Technology Co., Ltd.",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E6%94%AF%E4%BB%98%E5%AE%9D-%E4%BD%A0%E7%9A%84ai%E7%94%9F%E6%B4%BB%E4%BC%99%E4%BC%B4/id333206289?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=333206289&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/9f/48/af9f485f-b1bd-fbe3-b8d9-b565bf037838/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.290265+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "473411720e7d981277fdf19ef358702decafa9db6a2e5cfe44b8b0f9e48d3362",
+    "sha256": "3ec78f2f5205bd1d9d76b1f211f537ab4bc18c3a1a5a5f0578b2a7c153d529a6",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "Current official App Store artwork includes a bottom AI label.",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "bilibili",
+    "packageName": "com.bilibili.app.in",
+    "file": "bilibili.png",
+    "publisher": "Shanghai Bilibili Animation Co.,Ltd",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-%E5%BC%B9%E5%B9%95%E7%95%AA%E5%89%A7%E7%9B%B4%E6%92%AD%E9%AB%98%E6%B8%85%E8%A7%86%E9%A2%91/id736536022?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=736536022&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/70/99/b7709979-0703-0722-b561-c97b2bf5b644/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.291352+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "a60c44d8a5f7ce2f016023fe364310b5cdc6acd1c27e49f8cda6874050794ab1",
+    "sha256": "03f22a2892eb4324e36fb4f65ac266f08aa6c4c69d7e6d161a8388c1be70336c",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "Project manifest uses com.bilibili.app.in; artwork is official mainland Chinese Bilibili iOS app (tv.danmaku.bilianime), not a favicon or an Android-package-specific asset. Current official artwork includes an 英雄联盟 S16 seasonal promotion; original promotional text retained.",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "railway12306",
+    "packageName": "com.MobileTicket",
+    "file": "railway12306.png",
+    "publisher": "ACADEMY OF RAILWAY SCIENCES CO., ltd.",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E9%93%81%E8%B7%AF12306/id564818797?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=564818797&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/05/62/ad056221-9f87-c034-ce27-00c21a921bf3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.293266+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "6ab066365d3f1aa369b8cd758968c5234e3accde7b4223072d25543aada48307",
+    "sha256": "f54b99c877276f63f908612dc65c74a298d01c3040e4c7c60cb2d5ac38618464",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "redbook",
+    "packageName": "com.xingin.xhs",
+    "file": "redbook.png",
+    "publisher": "Xingin Information Technology (Shanghai) Co., Ltd",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%BD%A0%E7%9A%84%E7%94%9F%E6%B4%BB%E5%85%B4%E8%B6%A3%E7%A4%BE%E5%8C%BA/id741292507?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=741292507&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/73/d5/6b73d59a-7966-530d-dbaa-8d2f7e9c6923/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.289102+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "a220c8a3508fe0aba78abb3279664fb18f1fd58aa525a52dd3f076cfc1da954d",
+    "sha256": "f2d22875c6eb2171a8ae2312d0b15dbf305f56ced4e09d7fe00fad1a8bb5aac8",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "tencent_meeting",
+    "packageName": "com.tencent.wemeet.app",
+    "file": "tencent_meeting.png",
+    "publisher": "Tencent Technology (Shanghai) Company Limited",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E4%BC%9A%E8%AE%AE-%E5%A4%9A%E4%BA%BA%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE%E8%BD%AF%E4%BB%B6/id1484048379?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=1484048379&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/e4/df/b0e4df4e-e732-9e1c-7adf-69249498e8e8/AppIcon-Release-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.296524+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "37cc3b8b306e03755529fc1cb7d34d4bf04661f606190bc979f38f41aacd4d77",
+    "sha256": "4a3286c13e2ed15d4bcf36a31a7fb1bdea28bf8133e13245af0a3fa4f8f5d44b",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "wechat",
+    "packageName": "com.tencent.mm",
+    "file": "wechat.png",
+    "publisher": "Tencent Technology (Shenzhen) Company Limited",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E5%BE%AE%E4%BF%A1/id414478124?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=414478124&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/6b/3a/846b3ab8-9dea-e3e5-861e-f6ecaa0b3387/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.292126+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "1b2b5e70d0ac29aca0e21f054194d043bdd932ebea5486374bc2d3e8b46d0ae0",
+    "sha256": "c81d1a598078b7009b42ef856357924ff007170755956d4d7af527282b90c134",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "wechat_reading",
+    "packageName": "com.tencent.weread",
+    "file": "wechat_reading.png",
+    "publisher": "Tencent Technology (Shenzhen) Company Limited",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6/id952059546?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=952059546&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/8e/f6/038ef6ec-c9cc-47db-a0f3-f29e4394cf8f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.282880+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "da524310325375386305d69aba097d157573d32eb62ab9062542157cda8783e6",
+    "sha256": "97562854de04596a679e7c3caa5a3bc597b9c6e5d014085bb4a9785b32bc616f",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "amap",
+    "packageName": "com.autonavi.minimap",
+    "file": "amap.png",
+    "publisher": "AutoNavi Information Technology Co. Ltd.",
+    "sourcePlatform": "Apple App Store (China storefront), official publisher listing",
+    "page": "https://apps.apple.com/cn/app/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE-%E9%AB%98%E5%BE%B7%E6%89%93%E8%BD%A6-%E5%AF%BC%E8%88%AA%E5%85%AC%E4%BA%A4%E5%9C%B0%E9%93%81%E5%87%BA%E8%A1%8C/id461703208?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=461703208&country=cn",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/36/74/4736744e-e536-3313-1981-d3879684d2a9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11T07:36:51.297676+00:00",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "bb851cc9b8bf1db49db96e54cd68ae9793a9e5657eb061b9162b71e82d74dbb9",
+    "sha256": "88b16ff6d2e4b00876aa2b543c8142f576fd5a2554b34aa1e186882e722ac7d5",
+    "transform": "JPEG decoded and losslessly encoded as PNG with macOS sips; no resize, crop, recolor, background removal, or mask applied.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "ebay",
+    "packageName": "com.ebay.mobile",
+    "file": "ebay.png",
+    "publisher": "eBay Inc.",
+    "sourcePlatform": "iOS App Store artwork of the same publisher/product; Android package is repository identity.",
+    "page": "https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=282614216,1064216828,324684580,333903271&country=us",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/1d/21/601d21f2-6b62-1d5d-7d5f-94875e1c1508/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "17899f10cba7e32016ad998ba6c06cd96aafbdafd654e4c981e86a5737fe773a",
+    "sha256": "3132edca5f8da542c15252de2bc9063b68c46fa2c2a97d9d3678d1828e6e6ee5",
+    "transform": "Apple-provided 512 px artwork converted JPEG to PNG using macOS sips; no resize, recoloring, cropping, redrawing, added border, or rounded mask.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "reddit",
+    "packageName": "com.reddit.frontpage",
+    "file": "reddit.png",
+    "publisher": "REDDIT, INC.",
+    "sourcePlatform": "iOS App Store artwork of the same publisher/product; Android package is repository identity.",
+    "page": "https://apps.apple.com/us/app/reddit/id1064216828?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=282614216,1064216828,324684580,333903271&country=us",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/51/50/7251507a-76e3-49d4-aacb-266516757cfe/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "6071d01b46deb6a192a1878afe781b664818a2439e4b53b91a6a058f8f02da8a",
+    "sha256": "269acd760e950585dffa9716e0b66d7efd4ee4b18a1cb7c82d39b87919f6aa45",
+    "transform": "Apple-provided 512 px artwork converted JPEG to PNG using macOS sips; no resize, recoloring, cropping, redrawing, added border, or rounded mask.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "spotify",
+    "packageName": "com.spotify.music",
+    "file": "spotify.png",
+    "publisher": "Spotify",
+    "sourcePlatform": "iOS App Store artwork of the same publisher/product; Android package is repository identity.",
+    "page": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=282614216,1064216828,324684580,333903271&country=us",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/ca/fa/d5cafa8a-079b-f708-4704-6cc55a8fb160/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "fa57d75926b763ecc886c731984f39a98cf426925c2929c644ff3b3815fcbaf1",
+    "sha256": "e2587d6240367c520d0231ddabf21a1957f278271df71118f56f525cc892ed45",
+    "transform": "Apple-provided 512 px artwork converted JPEG to PNG using macOS sips; no resize, recoloring, cropping, redrawing, added border, or rounded mask.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "x",
+    "packageName": "com.twitter.android",
+    "file": "x.png",
+    "publisher": "X Corp.",
+    "sourcePlatform": "iOS App Store artwork of the same publisher/product; Android package is repository identity.",
+    "page": "https://apps.apple.com/us/app/x/id333903271?uo=4",
+    "discoveryUrl": "https://itunes.apple.com/lookup?id=282614216,1064216828,324684580,333903271&country=us",
+    "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/08/85/c3088526-2555-55f7-6f06-8ca8dd8d0dde/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "originalSha256": "f21ec7595345fc11d0b3142f86ea76c36bbe16a131f87d1e2ca2cd053a8c10e5",
+    "sha256": "d4b117ef4cbc79e5e773e58ef93e6292f7f48eace78ede229bbb5c3af9313cc3",
+    "transform": "Apple-provided 512 px artwork converted JPEG to PNG using macOS sips; no resize, recoloring, cropping, redrawing, added border, or rounded mask.",
+    "notes": "",
+    "kind": "publisher-product"
+  },
+  {
+    "id": "harmony-calendar",
+    "packageName": "com.android.calendar",
+    "file": "harmony7-calendar.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Huawei HarmonyOS 7 official product page",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/hero/highlights-2.jpg",
+    "sourceReference": null,
+    "originalSha256": "7b1239fff0aab5692ccab73bb562c49996f738f22a8b1d6f30aee2a52721efaa",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 225,
+      "height": 224
+    },
+    "sha256": "07a2f4e0512a49eb55ce270e559c6def49e699cfd10ae863bffa725589c2ef7a",
+    "cropBox": [
+      424,
+      311,
+      649,
+      535
+    ],
+    "transform": "Crop original official artwork; preserve native icon plate and glyph. Apply a 4x supersampled 25%-radius rounded-rectangle alpha mask inset 1 source pixel to remove exterior marketing background. No redraw, color editing, or AI generation.",
+    "versionEvidence": "Official title HarmonyOS 鸿蒙操作系统 7 - 华为官网; HarmonyOS 6 site navigation links HarmonyOS 7. Generic /cn/harmonyos/ resolves to legacy HarmonyOS 4."
+  },
+  {
+    "id": "harmony-clock",
+    "packageName": "com.android.deskclock",
+    "file": "harmony7-clock.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Huawei HarmonyOS 7 official product page",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/hero/highlights-2.jpg",
+    "sourceReference": null,
+    "originalSha256": "7b1239fff0aab5692ccab73bb562c49996f738f22a8b1d6f30aee2a52721efaa",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 225,
+      "height": 224
+    },
+    "sha256": "8e4d44c6c214d14fbeb5e217ac49845ea8caeac3011ddd944b0fb5328a97401b",
+    "cropBox": [
+      424,
+      567,
+      649,
+      791
+    ],
+    "transform": "Crop original official artwork; preserve native icon plate and glyph. Apply a 4x supersampled 25%-radius rounded-rectangle alpha mask inset 1 source pixel to remove exterior marketing background. No redraw, color editing, or AI generation.",
+    "versionEvidence": "Official title HarmonyOS 鸿蒙操作系统 7 - 华为官网; HarmonyOS 6 site navigation links HarmonyOS 7. Generic /cn/harmonyos/ resolves to legacy HarmonyOS 4."
+  },
+  {
+    "id": "harmony-calculator",
+    "packageName": "com.miui.calculator",
+    "file": "harmony-reference-calculator.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Owner-provided HarmonyOS reference; exact build unverified",
+    "page": "Owner-provided reference",
+    "downloadUrl": null,
+    "sourceReference": "codex-clipboard-c0d23df4-39ed-423f-b409-e3ee8edf3114.png",
+    "originalSha256": "dd713c918e12bd1ae5e59a1a2c484d1fb2e6ca8232cf7979e0a208c69a2978c9",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 128,
+      "height": 128
+    },
+    "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+    "cropBox": [
+      2171,
+      620,
+      2299,
+      748
+    ],
+    "transform": "Native-resolution 128×128 crop, no upscaling; 4x supersampled rounded-rectangle alpha mask, 2.5px inset and 31px radius, removes exterior wallpaper and coloured edge fringe. Original plate and symbol retained; no redraw or recolouring. No label included.",
+    "versionEvidence": "Not asserted to be HarmonyOS 7; exact source build unverified."
+  },
+  {
+    "id": "harmony-calculator",
+    "packageName": "com.android.calculator2",
+    "file": "harmony-reference-calculator.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Owner-provided HarmonyOS reference; exact build unverified",
+    "page": "Owner-provided reference",
+    "downloadUrl": null,
+    "sourceReference": "codex-clipboard-c0d23df4-39ed-423f-b409-e3ee8edf3114.png",
+    "originalSha256": "dd713c918e12bd1ae5e59a1a2c484d1fb2e6ca8232cf7979e0a208c69a2978c9",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 128,
+      "height": 128
+    },
+    "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+    "cropBox": [
+      2171,
+      620,
+      2299,
+      748
+    ],
+    "transform": "Native-resolution 128×128 crop, no upscaling; 4x supersampled rounded-rectangle alpha mask, 2.5px inset and 31px radius, removes exterior wallpaper and coloured edge fringe. Original plate and symbol retained; no redraw or recolouring. No label included.",
+    "versionEvidence": "Not asserted to be HarmonyOS 7; exact source build unverified."
+  },
+  {
+    "id": "harmony-weather",
+    "packageName": "com.miui.weather2",
+    "kind": "system-visual-skin",
+    "file": "weather-harmony7.png",
+    "publisher": "Huawei",
+    "sourcePlatform": "Official HarmonyOS 7 product page visual",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "discoveryUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/scripts/main.js?v001",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/performance/performance-speedup-2.jpg",
+    "retrieved": "2026-11-11T08:29:41.169417+00:00",
+    "originalDimensions": {
+      "width": 1800,
+      "height": 1360
+    },
+    "dimensions": {
+      "width": 273,
+      "height": 271
+    },
+    "originalSha256": "5e7560206e1495f6f289d08a4815c95b64ee67eb440b544345959eff091a4500",
+    "sha256": "8ce24fbe60c866e26d6553adbba025939c07f32733a3ead43db50d0f9dc8c56b",
+    "transform": {
+      "cropBoxLeftTopRightBottom": [
+        1269,
+        715,
+        1555,
+        1000
+      ],
+      "alphaTrimBox": [
+        5,
+        6,
+        278,
+        277
+      ],
+      "backgroundRemoval": "Only black pixels (max RGB <= 55) connected to crop boundary set alpha=0; original RGB preserved. No recoloring, redraw or scaling.",
+      "upscaled": false
+    },
+    "shape": "native rounded contour; alpha removed only around original silhouette",
+    "versionEvidence": "Source is current official HarmonyOS 7 page (meta date 2026-10-21). Icons are shown in its performance-speedup-2 visual, not an old EMUI asset.",
+    "verification": "Visual identity checked against Huawei official cloud-services browser art and user reference; weather is sun/cloud on blue tile.",
+    "notes": "Visual skin only; simulator package and functionality remain unchanged."
+  },
+  {
+    "id": "harmony-compass",
+    "packageName": "com.miui.compass",
+    "file": "harmony-reference-compass.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Owner-provided HarmonyOS reference; exact build unverified",
+    "page": "Owner-provided reference",
+    "downloadUrl": null,
+    "sourceReference": "codex-clipboard-c0d23df4-39ed-423f-b409-e3ee8edf3114.png",
+    "originalSha256": "dd713c918e12bd1ae5e59a1a2c484d1fb2e6ca8232cf7979e0a208c69a2978c9",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 128,
+      "height": 128
+    },
+    "sha256": "17bb3365e6479244997fae82e138f1d607be7a2b1abb0bf166327b320f2608c3",
+    "cropBox": [
+      1968,
+      198,
+      2096,
+      326
+    ],
+    "transform": "Native-resolution 128×128 crop, no upscaling; 4x supersampled rounded-rectangle alpha mask, 2.5px inset and 31px radius, removes exterior wallpaper and coloured edge fringe. Original plate and symbol retained; no redraw or recolouring. No label included.",
+    "versionEvidence": "Not asserted to be HarmonyOS 7; exact source build unverified."
+  },
+  {
+    "id": "harmony-phone",
+    "packageName": "com.android.contacts",
+    "kind": "user-reference-visual-skin",
+    "file": "phone-user-reference.png",
+    "publisher": "Huawei visual identity in user-provided reference; screenshot source unspecified",
+    "sourcePlatform": "User-provided Harmony desktop screenshot, OS build unknown",
+    "page": null,
+    "discoveryUrl": null,
+    "downloadUrl": null,
+    "retrieved": "2026-11-11T08:33:36.635184+00:00",
+    "originalDimensions": {
+      "width": 2560,
+      "height": 1835
+    },
+    "dimensions": {
+      "width": 131,
+      "height": 136
+    },
+    "originalSha256": "dd713c918e12bd1ae5e59a1a2c484d1fb2e6ca8232cf7979e0a208c69a2978c9",
+    "sha256": "4f85468e46f4924485deb2a97f943a894ab8ef09574de70da35b2d36e573f311",
+    "transform": {
+      "cropBoxLeftTopRightBottom": [
+        50,
+        1630,
+        194,
+        1774
+      ],
+      "alphaTrimBox": [
+        6,
+        2,
+        137,
+        138
+      ],
+      "backgroundRemoval": "For each row, estimate blue wallpaper from outside four-pixel side margins, preserve original RGB, alpha ramp by Euclidean RGB distance: 0 at <=12, 255 at >=48; crop only.",
+      "upscaled": false
+    },
+    "shape": "Original user-reference rounded icon, surrounding wallpaper alpha removed",
+    "versionEvidence": "User-provided target appearance only. Do not identify as HarmonyOS 7 or assert current official asset.",
+    "verification": "Phone is white handset on green; Messages has two pale speech bubbles on blue. Explicitly not green MeeTime video-call icon.",
+    "notes": "Fallback approved after searching current official HarmonyOS 7 and current Mate/Pura pages; official current Mate90 reference confirms blue-bubble/green-handset identities but extracted icons there are only ~55px and unsuitable as high-resolution production assets."
+  },
+  {
+    "id": "harmony-messages",
+    "packageName": "com.android.mms",
+    "kind": "user-reference-visual-skin",
+    "file": "messages-user-reference.png",
+    "publisher": "Huawei visual identity in user-provided reference; screenshot source unspecified",
+    "sourcePlatform": "User-provided Harmony desktop screenshot, OS build unknown",
+    "page": null,
+    "discoveryUrl": null,
+    "downloadUrl": null,
+    "retrieved": "2026-11-11T08:33:36.671835+00:00",
+    "originalDimensions": {
+      "width": 2560,
+      "height": 1835
+    },
+    "dimensions": {
+      "width": 132,
+      "height": 130
+    },
+    "originalSha256": "dd713c918e12bd1ae5e59a1a2c484d1fb2e6ca8232cf7979e0a208c69a2978c9",
+    "sha256": "d5f1c9f0e78668c6746414c98f9b1cd7c31e903cd5ed70fb8994cdcb6e8257a2",
+    "transform": {
+      "cropBoxLeftTopRightBottom": [
+        253,
+        1630,
+        397,
+        1774
+      ],
+      "alphaTrimBox": [
+        7,
+        6,
+        139,
+        136
+      ],
+      "backgroundRemoval": "For each row, estimate blue wallpaper from outside four-pixel side margins, preserve original RGB, alpha ramp by Euclidean RGB distance: 0 at <=12, 255 at >=48; crop only.",
+      "upscaled": false
+    },
+    "shape": "Original user-reference rounded icon, surrounding wallpaper alpha removed",
+    "versionEvidence": "User-provided target appearance only. Do not identify as HarmonyOS 7 or assert current official asset.",
+    "verification": "Phone is white handset on green; Messages has two pale speech bubbles on blue. Explicitly not green MeeTime video-call icon.",
+    "notes": "Fallback approved after searching current official HarmonyOS 7 and current Mate/Pura pages; official current Mate90 reference confirms blue-bubble/green-handset identities but extracted icons there are only ~55px and unsuitable as high-resolution production assets."
+  },
+  {
+    "id": "harmony-browser",
+    "packageName": "com.miui.browser",
+    "kind": "system-visual-skin",
+    "file": "browser-harmony7.png",
+    "publisher": "Huawei",
+    "sourcePlatform": "Official HarmonyOS 7 product page visual",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "discoveryUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/scripts/main.js?v001",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/performance/performance-speedup-2.jpg",
+    "retrieved": "2026-11-11T08:29:41.139590+00:00",
+    "originalDimensions": {
+      "width": 1800,
+      "height": 1360
+    },
+    "dimensions": {
+      "width": 271,
+      "height": 271
+    },
+    "originalSha256": "5e7560206e1495f6f289d08a4815c95b64ee67eb440b544345959eff091a4500",
+    "sha256": "ca90f6da1b5106353ad06f90105a5819a82f118c0346dd3b6a9fd036ad71cf43",
+    "transform": {
+      "cropBoxLeftTopRightBottom": [
+        200,
+        357,
+        484,
+        641
+      ],
+      "alphaTrimBox": [
+        6,
+        6,
+        277,
+        277
+      ],
+      "backgroundRemoval": "Only black pixels (max RGB <= 55) connected to crop boundary set alpha=0; original RGB preserved. No recoloring, redraw or scaling.",
+      "upscaled": false
+    },
+    "shape": "native rounded contour; alpha removed only around original silhouette",
+    "versionEvidence": "Source is current official HarmonyOS 7 page (meta date 2026-10-21). Icons are shown in its performance-speedup-2 visual, not an old EMUI asset.",
+    "verification": "Visual identity checked against Huawei official cloud-services browser art and user reference; weather is sun/cloud on blue tile.",
+    "notes": "Visual skin only; simulator package and functionality remain unchanged."
+  },
+  {
+    "id": "harmony-gallery",
+    "packageName": "com.miui.gallery",
+    "file": "harmony7-gallery.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Huawei HarmonyOS 7 official product page",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/hero/highlights-2.jpg",
+    "sourceReference": null,
+    "originalSha256": "7b1239fff0aab5692ccab73bb562c49996f738f22a8b1d6f30aee2a52721efaa",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 301,
+      "height": 302
+    },
+    "sha256": "41d04d2f50a858d6c2a8d621398c86ca39d9a3ff4979b102752fe861995ac47b",
+    "cropBox": [
+      1878,
+      805,
+      2179,
+      1107
+    ],
+    "transform": "Crop original official artwork; preserve native icon plate and glyph. Apply a 4x supersampled 25%-radius rounded-rectangle alpha mask inset 1 source pixel to remove exterior marketing background. No redraw, color editing, or AI generation.",
+    "versionEvidence": "Official title HarmonyOS 鸿蒙操作系统 7 - 华为官网; HarmonyOS 6 site navigation links HarmonyOS 7. Generic /cn/harmonyos/ resolves to legacy HarmonyOS 4."
+  },
+  {
+    "id": "harmony-notes",
+    "packageName": "com.miui.notes",
+    "file": "harmony7-notes.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Huawei HarmonyOS 7 official product page",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/hero/highlights-2.jpg",
+    "sourceReference": null,
+    "originalSha256": "7b1239fff0aab5692ccab73bb562c49996f738f22a8b1d6f30aee2a52721efaa",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 225,
+      "height": 224
+    },
+    "sha256": "37ae5ad1344110909233617b34b4331af7b32dc940e96d1c597957b7d7c0f4a2",
+    "cropBox": [
+      687,
+      311,
+      912,
+      535
+    ],
+    "transform": "Crop original official artwork; preserve native icon plate and glyph. Apply a 4x supersampled 25%-radius rounded-rectangle alpha mask inset 1 source pixel to remove exterior marketing background. No redraw, color editing, or AI generation.",
+    "versionEvidence": "Official title HarmonyOS 鸿蒙操作系统 7 - 华为官网; HarmonyOS 6 site navigation links HarmonyOS 7. Generic /cn/harmonyos/ resolves to legacy HarmonyOS 4."
+  },
+  {
+    "id": "harmony-files",
+    "packageName": "com.android.fileexplorer",
+    "file": "harmony-reference-files.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Owner-provided HarmonyOS reference; exact build unverified",
+    "page": "Owner-provided reference",
+    "sourceReference": "codex-clipboard-c0d23df4-39ed-423f-b409-e3ee8edf3114.png",
+    "originalSha256": "dd713c918e12bd1ae5e59a1a2c484d1fb2e6ca8232cf7979e0a208c69a2978c9",
+    "sha256": "6588068e682b81e3534e918c304c28b3ebc2bdeb412e89992c09225015ca2aba",
+    "dimensions": {
+      "width": 92,
+      "height": 93
+    },
+    "cropBox": [
+      688,
+      1063,
+      780,
+      1156
+    ],
+    "retrieved": "2026-11-11",
+    "transform": "Native crop of the yellow file-management icon in the owner reference system folder; antialiased rounded exterior alpha only; no redraw, recoloring or upscaling.",
+    "versionEvidence": "Exact HarmonyOS version unverified. Current official research did not yield a usable standalone mobile Files icon. Native 92×93 pixels; sufficient for prototype size, not a high-resolution release asset."
+  },
+  {
+    "id": "harmony-settings",
+    "packageName": "com.android.settings",
+    "file": "harmony-reference-settings.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Owner-provided HarmonyOS reference; exact build unverified",
+    "page": "Owner-provided reference",
+    "downloadUrl": null,
+    "sourceReference": "codex-clipboard-c0d23df4-39ed-423f-b409-e3ee8edf3114.png",
+    "originalSha256": "dd713c918e12bd1ae5e59a1a2c484d1fb2e6ca8232cf7979e0a208c69a2978c9",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 128,
+      "height": 128
+    },
+    "sha256": "7544b3d629dd88c2aa9895cee45ec771d385e4b7ae6379e4a5f6da1e820c96bc",
+    "cropBox": [
+      1765,
+      198,
+      1893,
+      326
+    ],
+    "transform": "Native-resolution 128×128 crop, no upscaling; 4x supersampled rounded-rectangle alpha mask, 2.5px inset and 31px radius, removes exterior wallpaper and coloured edge fringe. Original plate and symbol retained; no redraw or recolouring. No label included.",
+    "versionEvidence": "Not asserted to be HarmonyOS 7; exact source build unverified."
+  },
+  {
+    "id": "harmony-email",
+    "packageName": "dev.mobilegym.email",
+    "file": "harmony7-email.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Huawei HarmonyOS 7 official product page",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/hero/highlights-2.jpg",
+    "sourceReference": null,
+    "originalSha256": "7b1239fff0aab5692ccab73bb562c49996f738f22a8b1d6f30aee2a52721efaa",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 225,
+      "height": 223
+    },
+    "sha256": "21f9445df0a0792d852bde753f21c1bfa280177838277610bc4a87c71306681d",
+    "cropBox": [
+      687,
+      830,
+      912,
+      1053
+    ],
+    "transform": "Crop original official artwork; preserve native icon plate and glyph. Apply a 4x supersampled 25%-radius rounded-rectangle alpha mask inset 1 source pixel to remove exterior marketing background. No redraw, color editing, or AI generation.",
+    "versionEvidence": "Official title HarmonyOS 鸿蒙操作系统 7 - 华为官网; HarmonyOS 6 site navigation links HarmonyOS 7. Generic /cn/harmonyos/ resolves to legacy HarmonyOS 4."
+  },
+  {
+    "id": "harmony-themes",
+    "packageName": "com.android.thememanager",
+    "file": "harmony7-themes.png",
+    "publisher": "Huawei",
+    "kind": "system-visual-skin",
+    "sourcePlatform": "Huawei HarmonyOS 7 official product page",
+    "page": "https://consumer.huawei.com/cn/harmonyos-7/",
+    "downloadUrl": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/harmonyos-7/video/hero/highlights-2.jpg",
+    "sourceReference": null,
+    "originalSha256": "7b1239fff0aab5692ccab73bb562c49996f738f22a8b1d6f30aee2a52721efaa",
+    "retrieved": "2026-11-11",
+    "dimensions": {
+      "width": 301,
+      "height": 303
+    },
+    "sha256": "c22e73cf8fa285184e0f8201152baffe968eb5afb009bebad3d45a1e066e7c15",
+    "cropBox": [
+      1878,
+      254,
+      2179,
+      557
+    ],
+    "transform": "Crop original official artwork; preserve native icon plate and glyph. Apply a 4x supersampled 25%-radius rounded-rectangle alpha mask inset 1 source pixel to remove exterior marketing background. No redraw, color editing, or AI generation.",
+    "versionEvidence": "Official title HarmonyOS 鸿蒙操作系统 7 - 华为官网; HarmonyOS 6 site navigation links HarmonyOS 7. Generic /cn/harmonyos/ resolves to legacy HarmonyOS 4."
+  }
+]

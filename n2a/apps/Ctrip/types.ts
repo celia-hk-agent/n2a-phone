@@ -1,0 +1,14 @@
+export type Segment = {direction:string; from:string; to:string; departureAt:string; arrivalAt:string; status:string};
+export type Order = {id:string; productType:'flight'|'hotel'; status:string; amount:number; paymentId?:string|null;
+  passengers?:{id:string;name:string}[]; segments?:Segment[]; tickets?:{passengerId:string;segments:Segment[]}[];
+  hotelId?:string; hotelName?:string; checkIn?:string; checkOut?:string; roomType?:string; guests?:number;
+  guestNames?:string[]; changeOpensAt?:string; changeId?:string; refundId?:string; closeReason?:string;
+  freeCancelUntil?:string; cancellationFee?:number; chargedCancellationFee?:number};
+export type Hotel = {id:string;name:string;roomType:string;maxGuests:number;inventory:Record<string,{rooms:number;price:number}>;freeCancelUntil:string};
+export type FlightOption = {id:string;orderId:string;segments:Segment[];seats:number;kind:string;additionalAmount:number;unavailableAt?:string};
+export type Disruption = {id:string;orderId:string;issuedAt:string;proof:string;reason:string};
+export type Waiver = {id:string;orderId:string;status:string;approvalId?:string;expiresAt?:string;platformOpinion?:string;hotelOpinion?:string};
+export type Refund = {id:string;orderId:string;amount:number;channelStatus:string;platformStatus:string;paymentId:string;expectedBy?:string};
+export type Change = {id:string;orderId:string;status:string;segments:Segment[]};
+export type CtripState = {orders:Order[];hotels:Hotel[];flightOptions:FlightOption[];disruptions:Disruption[];waivers:Waiver[];refunds:Refund[];changes:Change[]};
+export type HotelQuote = {hotelId:string;hotelName:string;available:boolean;amount?:number;quoteId?:string;nights:number;checkIn:string;checkOut:string;roomType:string;guests:number};

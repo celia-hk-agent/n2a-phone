@@ -1,0 +1,18 @@
+export const strings = {
+  externalResult: 'Agent 处理结果',
+  title: 'Agent 回复方案', pending: '待你确认', executing: '正在发送', sent: '已发送',
+  rejected: '已拒绝', expired: '方案已失效', failed: '发送失败',
+  source: '收到的消息', replyTo: '回复给', draft: '建议回复（可编辑）',
+  accept: '同意发送', reject: '拒绝', waiting: '确认前不会发送消息',
+  rules: '规则演示', external: '外部 Agent', sentHint: '已按你确认的内容发送到微信',
+  mock: 'Mock Agent · 固定规则', mockResult: 'Mock Agent 已完成回复',
+  sentEmailHint: '已按你确认的内容发送邮件，可在已发送中查看',
+  replyEmailMaterials: '邮件已收到，我会提前阅读会议资料，谢谢。',
+  rejectedHint: '已拒绝，没有发送消息', expiredHint: '聊天或联系人状态已变化，请基于最新消息重新生成方案。',
+  failedHint: '无法发送。请检查联系人及登录状态，重新生成方案。',
+  unavailable: '操作未就绪，请等待 Agent 连接', invalidDraft: '回复内容不能为空，且不能超过 10000 字符',
+  reasonConfirm: '检测到需要确认的会议消息，已整理回复草稿。',
+  reasonReply: '检测到问题或回复请求，已准备待确认的回复。',
+  replyConfirmTopic: '收到，{topic}，我会准时参加。',
+  replyConfirm: '收到，我会准时参加。', replyGeneric: '收到，我确认一下后回复你。',
+};
