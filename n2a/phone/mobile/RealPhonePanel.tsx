@@ -1,6 +1,6 @@
 import React from 'react';
 import {useRealPhone,endRealPhone,muteRealPhone,dismissRealPhone,terminal} from './realPhone';
-import {realPhoneStrings as s} from '../../shared/res/strings';
+import {realPhoneStrings as s} from '../../shared/res/phoneStrings';
 const statuses:Record<string,string>={preparing:s.preparing,connecting:s.connectingCall,ringing:s.ringing,'in-progress':s.connected,ending:s.ending,completed:s.ended,busy:s.busy,'no-answer':s.noAnswer,failed:s.failed,canceled:s.canceled};
 export function RealPhone(){
   const phone=useRealPhone();

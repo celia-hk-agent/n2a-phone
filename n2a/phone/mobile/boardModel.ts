@@ -1,5 +1,5 @@
 import type {PhoneState} from '../../shared/types';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 
 export function boardItems(state:PhoneState,approvingId?:string){
   const proposals=[...state.proposals].sort((a,b)=>(b.decidedAt??b.createdAt??0)-(a.decidedAt??a.createdAt??0)||(b.sequence??0)-(a.sequence??0));

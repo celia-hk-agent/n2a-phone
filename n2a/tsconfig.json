@@ -1,0 +1,76 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "types": [
+      "node",
+      "react",
+      "react-dom",
+      "vite/client"
+    ],
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "esModuleInterop": true,
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@n2a/phone": ["./phone/public.ts"],
+      "@n2a/phone/time": ["./phone/time.ts"],
+      "@/*": [
+        "./*"
+      ]
+    },
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+
+    "strict": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": [
+    "index.tsx",
+    "agent/catalog.ts",
+    "agent/runtime.ts",
+    "agent/bootstrap.ts",
+    "admin/**/*.tsx",
+    "phone/**/*.ts",
+    "phone/**/*.tsx",
+    "shared/**/*.ts",
+    "studio/**/*.ts",
+    "studio/**/*.tsx",
+    "infra/**/*.ts",
+    "runtime/**/*.ts",
+    "runtime/**/*.tsx",
+    "os/**/*.ts",
+    "os/**/*.tsx",
+    "apps/**/*.ts",
+    "apps/**/*.tsx",
+    "apps/**/*.d.ts",
+    "system/**/*.ts",
+    "system/**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "decompiled",
+    "apks",
+    "runs",
+    "bench_env",
+    "auto_explore",
+    "ui_dumps",
+    "extracted_assets",
+    "all_dicts"
+  ],
+  "references": [
+    { "path": "./tsconfig.node.json" }
+  ]
+}

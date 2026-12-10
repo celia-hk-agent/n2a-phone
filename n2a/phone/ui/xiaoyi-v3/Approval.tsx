@@ -19,7 +19,7 @@ import { useXStrings } from "./res/strings";
 import { AppBadge, useFormat } from "./shared";
 import { decisionPreview, decisionActionPreview, requestMatchesSource } from './decisionPresentation';
 import { pushX } from './navigation';
-import {realPhoneStrings} from '../../../shared/res/strings';
+import {realPhoneStrings} from '../../../shared/res/phoneStrings';
 import {nowPresentation} from './nowPresentation';
 
 export function useApproval(id: string) {

@@ -1,6 +1,6 @@
 import * as original from '../../os/createAppStore';
 import {call, reportUnsupported, useBridge} from './bridge';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 import {projectAppState} from './appProjection';
 import {readThrough} from '../../apps/Wechat/utils/unread';
 export * from '../../os/createAppStore';

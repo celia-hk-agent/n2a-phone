@@ -1,7 +1,7 @@
 import * as TimeService from '../../os/TimeService';
 import type {CallLogEntry} from '../../system/Contacts/phoneTypes';
 import type {PhoneState} from '../../shared/types';
-import type {RealCall} from '../../shared/voiceApi';
+import type {RealCall} from './voiceClient';
 
 /** Service history belongs to the selected run; direct calls belong to this browser's phone. */
 export function phoneCallLogs(state:PhoneState, direct:RealCall[]=[]):CallLogEntry[]{

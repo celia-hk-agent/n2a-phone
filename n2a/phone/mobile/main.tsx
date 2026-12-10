@@ -25,7 +25,7 @@ import {SIMULATOR_CONFIG} from '../../os/data';
 import {initializeBridge,useBridge,reportUnsupported} from './bridge';
 import {syncNotifications} from './notifications';
 import {project} from './projection';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 import {AssistantConversation} from './AssistantConversation';
 import {openAssistant,closeAssistant,useAssistant} from './assistantState';
 import {nextNotificationFocus} from './notificationFollow';

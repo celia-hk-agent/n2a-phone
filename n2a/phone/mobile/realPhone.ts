@@ -1,7 +1,7 @@
 import {create} from 'zustand';
 import type {Call,Device} from '@twilio/voice-sdk';
-import {voiceApi,type VoiceState,type RealCall} from '../../shared/voiceApi';
-import {realPhoneStrings as s} from '../../shared/res/strings';
+import {voiceApi,type VoiceState,type RealCall} from './voiceClient';
+import {realPhoneStrings as s} from '../../shared/res/phoneStrings';
 export const terminal=new Set(['completed','busy','no-answer','failed','canceled']);
 interface PhoneState {call?:RealCall;open:boolean;muted:boolean;error:string;history:RealCall[]}
 export const useRealPhone=create<PhoneState>(()=>({open:false,muted:false,error:'',history:[]}));

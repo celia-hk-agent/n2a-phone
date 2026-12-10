@@ -7,13 +7,13 @@ import {SystemShadeService} from '../../os/SystemShadeService';
 import {call,useBridge,reportDirectCall} from './bridge';
 import {useRealPhone,dialRealPhone,refreshRealPhone,terminal} from './realPhone';
 import {syncPhoneCallHistory} from './phoneApps';
-import {hasLocalVoice} from '../../shared/voiceApi';
+import {hasLocalVoice} from './voiceClient';
 import {dialRoute} from './dialRouting';
 import {CallSession} from './CallSession';
 import {RealPhone} from './RealPhonePanel';
 import {closeAssistant} from './assistantState';
 import {closeActionBoard} from './boardState';
-import {callStrings as s,strings as ui} from '../../shared/res/strings';
+import {callStrings as s,strings as ui} from '../../shared/res/phoneStrings';
 
 export function showCallPage(){
   if(!window.__OS__)return false;

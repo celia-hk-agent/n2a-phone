@@ -2,7 +2,7 @@
 import * as original from '../../os/FileSystemService';
 import type {FSNode} from '../../os/types';
 import {useBridge,call,reportUnsupported} from './bridge';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 export * from '../../os/FileSystemService';
 
 type RunNode=FSNode & {content?:string;uri?:string;favorite?:boolean};

@@ -1,5 +1,5 @@
 import type {PhoneState} from '../../shared/types';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 
 export function canSubmitMessage(state:PhoneState|null){
   return !!state&&state.manualChatSupported!==false&&!state.readOnly&&state.agentReady&&['ready','running','playground'].includes(state.phase)&&!state.userMessageInteractions?.some(i=>i.status==='pending');

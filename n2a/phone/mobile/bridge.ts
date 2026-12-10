@@ -1,6 +1,6 @@
 import {create} from 'zustand';
 import type {PhoneState,UserMessageReceipt,StepIntent} from '../../shared/types';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 import {useUI,useUIDrafts} from '../ui/state';
 import {canSwitchUI,resolveUI} from '../ui/registry';
 import {configureOptionalUITransition} from '../ui/optionalHost';

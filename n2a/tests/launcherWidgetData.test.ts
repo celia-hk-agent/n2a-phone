@@ -1,0 +1,17 @@
+import { describe,it,expect } from 'vitest';
+import { numericWeather,readWeather,weatherCondition,upcomingEvents,modernWidgetKind,LEGACY_WEATHER_WIDGET,LEGACY_DECORATION_WIDGET } from '../os/launcher/widgetData';
+import type { WeatherStateV1 } from '../apps/Weather/utils/weatherStore';
+import type { CalendarEvent } from '../shared/calendarTypes';
+import * as TimeService from '../os/TimeService';
+const now=TimeService.parseToTimestamp('2026-10-19T09:05:00+08:00');
+function weather(temp:unknown,unit='celsius',updatedAt=now){return {selectedCityId:'beijing',savedCities:[{id:'beijing',name:'北京市'}],settings:{tempUnit:unit},bundlesByCityId:{beijing:{updatedAt,bundle:{now:{temp,text:'阴'},daily:[]}}}} as unknown as WeatherStateV1;}
+function event(id:string,startTs:number,endTs:number,allDay=false):CalendarEvent{return {id,title:id,type:'event',allDay,startTs,endTs};}
+describe('honest launcher widget data',()=>{
+ it('distinguishes unavailable from genuine zero temperature',()=>{expect(readWeather(undefined,now)).toBeNull();expect(readWeather(weather(''),now)).toBeNull();expect(readWeather(weather('not-a-number'),now)).toBeNull();expect(readWeather(weather('0'),now)?.temp).toBe(0);expect(numericWeather(null)).toBeNull();});
+ it('converts valid values only and keeps absent high/low absent',()=>{const w=readWeather(weather('0','fahrenheit'),now)!;expect(w.temp).toBe(32);expect(w.high).toBeNull();expect(w.low).toBeNull();expect(readWeather(weather('','fahrenheit'),now)).toBeNull();});
+ it('does not make old or unknown-time data look current',()=>{expect(readWeather(weather('12','celsius',now-4*3600000),now)?.stale).toBe(true);expect(readWeather(weather('12','celsius',0),now)?.updatedAt).toBeNull();expect(readWeather(weather('12'),now)?.stale).toBe(false);});
+ it('chooses today’s forecast and marks previous-day observations as old',()=>{const t=TimeService.fromLocalParts(2026,9,20,1).getTime();const w=weather('0','fahrenheit',TimeService.fromLocalParts(2026,9,19,23).getTime());w.bundlesByCityId.beijing.bundle.daily=[{fxDate:'2026-10-19',tempMax:'20',tempMin:'-2'},{fxDate:'2026-10-20',tempMax:'8',tempMin:'0'}] as never;const r=readWeather(w,t)!;expect(r.high).toBe(46);expect(r.low).toBe(32);expect(r.stale).toBe(true);});
+ it('does not substitute sun for overcast or unknown conditions',()=>{expect(weatherCondition('阴')).toBe('cloudy');expect(weatherCondition('多云')).toBe('partlyCloudy');expect(weatherCondition('Overcast')).toBe('cloudy');expect(weatherCondition('')).toBe('unknown');expect(weatherCondition('Thunderstorms')).toBe('thunder');});
+ it('keeps ongoing/all-day and upcoming events, without mutating the source',()=>{const day=TimeService.fromTimestamp(now);day.setHours(0,0,0,0);const list=[event('later',now+3600000,now+7200000),event('ended',now-7200000,now-3600000),event('all-day',day.getTime(),day.getTime()+86400000,true),event('invalid',NaN,now+1),event('far',now+10*86400000,now+11*86400000)];expect(upcomingEvents(list,now)?.map(e=>e.id)).toEqual(['all-day','later']);expect(list[0].id).toBe('later');expect(upcomingEvents(undefined,now)).toBeNull();expect(upcomingEvents([],now)).toEqual([]);});
+ it('maps only the two legacy default widgets and keeps user theme widgets',()=>{expect(modernWidgetKind({widgetType:'wmr',widgetId:LEGACY_WEATHER_WIDGET})).toBe('weather');expect(modernWidgetKind({widgetType:'wmr',widgetId:LEGACY_DECORATION_WIDGET})).toBe('calendar');expect(modernWidgetKind({widgetType:'wmr',widgetId:'custom'})).toBe('wmr');});
+});
