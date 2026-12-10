@@ -3,7 +3,7 @@ import {useOptionalUI} from '../ui/optionalHost';
 import React,{useState} from 'react';
 import {Check,X} from 'lucide-react';
 import {useBridge,call} from './bridge';
-import {strings as s,realPhoneStrings} from '../../shared/res/strings';
+import {strings as s,realPhoneStrings} from '../../shared/res/phoneStrings';
 import xiaoyi from '../../shared/assets/xiaoyi.png';
 import {actionFailure,presentAction,proposalActions} from './actionPresentation';
 import {openActionBoard} from './boardState';

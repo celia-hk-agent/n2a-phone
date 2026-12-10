@@ -2,7 +2,7 @@ import {create} from 'zustand';
 import type {OSNotification,OSNotificationSnapshot,AppId} from '../../os/types';
 import type {PhoneState} from '../../shared/types';
 import {call,useBridge} from './bridge';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 import xiaoyi from '../../shared/assets/xiaoyi.png';
 import {groupNotifications} from '../../os/utils/groupNotifications';
 const store=create<OSNotificationSnapshot>(()=>({items:[],unreadCount:0}));

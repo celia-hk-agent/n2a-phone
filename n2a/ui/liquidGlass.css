@@ -1,0 +1,20 @@
+/* N2A's shared Liquid Glass material. See design-system/MASTER.md. */
+:root{
+  --lg-font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;
+  --lg-ink:#18243b;--lg-secondary:#495b75;--lg-muted:#5a6b83;
+  --lg-accent:#0068df;--lg-accent-bright:#1687ff;--lg-accent-soft:rgba(0,104,223,.09);
+  --lg-line:rgba(255,255,255,.82);--lg-divider:rgba(43,68,104,.12);
+  --lg-surface:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,255,255,.50) 48%,rgba(255,255,255,.70));
+  --lg-control:linear-gradient(150deg,rgba(255,255,255,.84),rgba(255,255,255,.42));
+  --lg-field:rgba(255,255,255,.58);--lg-inset:rgba(237,244,255,.65);
+  --lg-primary:linear-gradient(165deg,#096ce0,#005bc9);
+  --lg-blur:blur(24px) saturate(1.5);
+  --lg-shadow:0 10px 30px rgba(38,66,111,.10),0 2px 6px rgba(38,66,111,.04),inset 0 1px 0 rgba(255,255,255,.94),inset 0 -1px 0 rgba(255,255,255,.36);
+  --lg-control-shadow:0 4px 12px rgba(38,66,111,.10),inset 0 1px 0 rgba(255,255,255,.96),inset 0 -1px 0 rgba(255,255,255,.42);
+  --lg-canvas:radial-gradient(ellipse at 9% 8%,rgba(128,187,255,.55),transparent 55%),radial-gradient(ellipse at 98% 43%,rgba(180,163,248,.34),transparent 60%),radial-gradient(ellipse at 20% 93%,rgba(144,222,229,.40),transparent 60%),linear-gradient(155deg,#edf5ff,#f0f3fd 55%,#e7f4f8);
+  --lg-radius:26px;--lg-notification-radius:16px;--lg-pill:999px;--lg-focus:0 0 0 3px rgba(0,104,223,.25);
+}
+.lg-surface{background:var(--lg-surface);border:1px solid var(--lg-line);box-shadow:var(--lg-shadow);-webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root{--lg-surface:#f6f9ff;--lg-control:#f8faff;--lg-field:#fff}}
+@media(prefers-reduced-transparency:reduce){:root{--lg-surface:#f6f9ff;--lg-control:#fff;--lg-field:#fff;--lg-blur:none}}
+@media(prefers-contrast:more){:root{--lg-ink:#081322;--lg-secondary:#263b55;--lg-muted:#31435d;--lg-line:rgba(38,61,95,.42);--lg-divider:rgba(38,61,95,.3);--lg-surface:#f6f9ff;--lg-control:#fff;--lg-field:#fff;--lg-blur:none}}

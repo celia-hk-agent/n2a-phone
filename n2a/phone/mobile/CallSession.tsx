@@ -1,6 +1,6 @@
 import React,{useState} from 'react';
 import {call,useBridge} from './bridge';
-import {callStrings as s,realPhoneStrings as real} from '../../shared/res/strings';
+import {callStrings as s,realPhoneStrings as real} from '../../shared/res/phoneStrings';
 export function CallSession(){
   const {state,decidable,canHangup,endingCallId}=useBridge();
   const live=decidable&&!state?.readOnly&&['running','playground'].includes(state?.phase??'');

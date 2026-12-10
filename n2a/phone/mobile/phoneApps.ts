@@ -5,7 +5,7 @@ import {useSmsProviderStore} from '../../os/providers/SmsProvider';
 import {useMediaProviderStore} from '../../os/providers/MediaProvider';
 import {useOsStateStore} from '../../os/OsStateStore';
 import {phoneCallLogs} from './callHistory';
-import type {RealCall} from '../../shared/voiceApi';
+import type {RealCall} from './voiceClient';
 import ContentResolver from '../../os/ContentResolver';
 import {projectAppState} from './appProjection';
 import type {PhoneState} from '../../shared/types';

@@ -7,7 +7,7 @@ import {useAssistant,openAssistant,closeAssistant} from './assistantState';
 import {useBridge,call} from './bridge';
 import {typeUserMessage} from './typeUserMessage';
 import {conversationMessages,hasUnconfirmedDelivery,deliverMessage,outgoingKey,useOutgoingMessages,type OutgoingMessage} from './outgoingMessages';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 import xiaoyi from '../../shared/assets/xiaoyi.png';
 
 export function AssistantConversation(){

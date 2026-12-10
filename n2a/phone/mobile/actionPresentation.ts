@@ -1,5 +1,5 @@
 import type {Action,PhoneState,Proposal} from '../../shared/types';
-import {strings as s,actionAppNames,actionVerbs,actionFieldLabels} from '../../shared/res/strings';
+import {strings as s,actionAppNames,actionVerbs,actionFieldLabels} from '../../shared/res/phoneStrings';
 
 type ActionPreview={label:string;subject?:string;body:string};
 

@@ -8,7 +8,7 @@ import {AgentCommandInput} from './AgentCommandInput';
 import {useKeyboard} from '../../os/keyboard/useKeyboard';
 import {boardItems,boardStatus,quietBriefs} from './boardModel';
 import {actionFailure,presentAction,proposalActions,proposalSource} from './actionPresentation';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 import * as TimeService from '../../os/TimeService';
 import xiaoyi from '../../shared/assets/xiaoyi.png';
 import './actionBoard.css';

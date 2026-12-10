@@ -5,7 +5,7 @@ import {openAssistant} from './assistantState';
 import {useCommandSubmission,type CommandContext} from './useCommandSubmission';
 import {messagePlaceholder} from './messageCapabilities';
 import {KeyboardService} from '../../os/keyboard/KeyboardService';
-import {strings as s} from '../../shared/res/strings';
+import {strings as s} from '../../shared/res/phoneStrings';
 
 export function AgentCommandInput({context,placeholder,keepKeyboard=false}:{context:CommandContext;placeholder:string;keepKeyboard?:boolean}){
   const {state,canMessage,pending}=useBridge();
